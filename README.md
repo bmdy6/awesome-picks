@@ -44,9 +44,9 @@
 - [我自己的项目](#own-projects)
 - [维护方式](#maintenance)
 
-外部项目 **261** 个：精选 70、值得看 164、看过没选 27；自有公开项目 **7** 个。
+外部项目 **275** 个：精选 85、值得看 163、看过没选 27；自有公开项目 **7** 个。
 另收好看的前端页面 **28** 个。
-整理日期：2026-11-23。
+整理日期：2026-12-01。
 
 <a id="category-1"></a>
 
@@ -119,18 +119,19 @@
 
 ## Agent 技能与提示词
 
-### 精选（9）
+### 精选（10）
 
 | 项目 | 是什么 | 为什么收藏 | 状态 |
 | --- | --- | --- | --- |
 | [danielvm-git/bigpowers](https://github.com/danielvm-git/bigpowers) | 包含计划、测试和验证流程的工程技能库 | 借可执行验收、逐行为测试和分层验证，不整套搬入规则库。 | 收藏 |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 鼓励减少无用代码和实现复杂度的 Agent 技能 | 通过技能约束减少无用代码，强调实现简洁与必要验证。 | 收藏 |
 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 覆盖目标澄清、工程维护和写作的技能合集 | 把模糊目标澄清、工程执行和写作拆成可复用技能。 | 收藏 |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 帮助编程 Agent 改善视觉设计的技能 | 提供设计工程指引，帮助编程 Agent 处理界面细节。 | 收藏 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 帮助编程 Agent 改善网站布局、字体与配图的设计技能 | 保留商业网站的排版、真实配图与微交互指引，减少生成页面的模板感。 | 收藏 |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | 面向工程实践的 Agent 技能集合 | 提供可按实际工程任务单独采用的 Agent 技能。 | 收藏 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 按产品需求组合配色、字体与界面规范的设计技能 | 保留按行业和产品风格生成设计系统的思路，作为页面设计规范的参考。 | 收藏 |
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 帮助编程 Agent 生成和检查网页设计的技能 | 明确收藏为网页设计候选，已读说明，尚未安装或试用。 | 收藏 |
 | [obra/superpowers](https://github.com/obra/superpowers) | 组织 Agent 开发流程与工程规范的技能框架 | 将设计、计划、开发与验证组合成可复用技能流程。 | 收藏 |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 提供界面审查与设计改进指令的技能库 | 用 polish、critique、audit 等指令细化界面设计与审查。 | 收藏 |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 提供界面审查、精修指令与质量规则的设计工具 | 可对已有页面做 critique、audit 和 polish，并用确定性规则检查常见界面问题。 | 收藏 |
 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 生成机器与复杂系统交互示意图的技能 | 把抽象概念变成可操作的交互图形和工作对象。 | 收藏 |
 
 <details><summary>值得看（19）</summary>
@@ -308,13 +309,14 @@
 
 ## 浏览器与自动化
 
-### 精选（6）
+### 精选（7）
 
 | 项目 | 是什么 | 为什么收藏 | 状态 |
 | --- | --- | --- | --- |
 | [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 通过结构化决策驱动浏览器动作的实验工具 | 看中只从已观察节点选择动作、执行前校验页面状态的约束。 | 收藏 |
 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 与 Agent 共享登录态并执行网页操作的浏览器 | 让人与 Agent 在独立任务空间中并行使用浏览器。 | 收藏 |
 | [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | 提供网络搜索与抓取能力的 MCP 服务 | 已有标准库直连初始化、工具发现和调用成功的记录，长期额度待验证。 | 试过 |
+| [microsoft/playwright](https://github.com/microsoft/playwright) | 驱动 Chromium、Firefox 与 WebKit 的自动化测试框架 | 保留真实浏览器交互、截图与端到端回归测试能力，辅助页面和流程验收。 | 收藏 |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 为 Agent 提供多平台搜索和原文读取的工具 | 已安装并完成 GitHub 只读查询，部分渠道仍待各自验收。 | 试过 |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 供 Agent 操作浏览器的命令行工具 | 旧调研作为日常浏览器的按需补充，适合批量操作和 CI。 | 收藏 |
 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 通过系统辅助功能识别、点击和填写 Mac 等平台的桌面应用控件的 CLI | 想用 Codex 操作 Finder、TextEdit 这类桌面应用，先验证本机能否定位控件、输入并读回。 | 收藏 |
@@ -352,12 +354,25 @@
 
 ## 设计与前端
 
-### 精选（2）
+### 精选（15）
 
 | 项目 | 是什么 | 为什么收藏 | 状态 |
 | --- | --- | --- | --- |
+| [clauderic/dnd-kit](https://github.com/clauderic/dnd-kit) | 支持多种输入方式与框架的 Web 拖拽工具集 | 保留看板、列表排序与多容器拖拽的实现参考，并支持键盘和触屏输入。 | 收藏 |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 为界面与动效提供设计、实现和审查建议的技能 | 做弹窗、页面切换或点击反馈时，参考缓动曲线、时长和交互细节的选择依据。 | 收藏 |
+| [emilkowalski/sonner](https://github.com/emilkowalski/sonner) | 面向 React 的 Toast 轻提示组件 | 用统一的 Toaster 和 toast 调用组织操作反馈；可看[官方演示](https://sonner.emilkowal.ski/)。 | 收藏 |
+| [floating-ui/floating-ui](https://github.com/floating-ui/floating-ui) | 处理浮层锚点定位、边界碰撞与交互的底层库 | 为提示、下拉框和弹出层处理滚动容器与视口边缘的定位问题。 | 收藏 |
+| [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | 提供多框架包与 SVG 资源的开源图标库 | 保留风格统一的线性图标，便于在不同页面和组件间统一视觉语言。 | 收藏 |
+| [magicuidesign/magicui](https://github.com/magicuidesign/magicui) | 面向设计工程的 UI 组件集合 | 收藏用于官网首屏和展示卡片的动效组件参考；可浏览[官方组件文档](https://magicui.design/docs)。 | 收藏 |
 | [microsoft/flint-chart](https://github.com/microsoft/flint-chart) | 通过对话生成和调整图表的工具 | 旧调研列为图表能力候选，具体接入与效果仍待验证。 | 收藏 |
+| [motiondivision/motion](https://github.com/motiondivision/motion) | 支持 JavaScript、React 和 Vue 的 Web 动画库 | 用于弹簧、布局过渡、手势和滚动动效；可参考[官方示例](https://motion.dev/examples)。 | 收藏 |
+| [penpot/penpot](https://github.com/penpot/penpot) | 可自托管的开源协作设计与原型平台 | 用开放标准、设计变量及 Grid/Flex 布局连接设计与开发；[官方演示](https://github.com/user-attachments/assets/7c67fd7c-04d3-4c9b-88ec-b6f5e23f8332)。 | 收藏 |
+| [radix-ui/primitives](https://github.com/radix-ui/primitives) | 注重可访问性与定制能力的底层 UI 组件库 | 为弹窗、菜单等交互提供基础行为，便于在自有视觉规范上搭建组件。 | 收藏 |
+| [recharts/recharts](https://github.com/recharts/recharts) | 基于 React 与 D3 的声明式 SVG 图表库 | 以可组合组件搭建后台和分析页面的交互图表，便于单独定制坐标轴与提示。 | 收藏 |
+| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 可直接获取源码并定制的 UI 组件集合 | 保留组件源码以便按项目修改，作为搭建自有组件库的起点。 | 收藏 |
+| [storybookjs/storybook](https://github.com/storybookjs/storybook) | 独立构建、预览、测试和记录 UI 组件的工作台 | 把组件状态单独展示，便于调整样式、检查交互并维护组件文档。 | 收藏 |
 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | 分析现有软件并辅助重建交互的工具 | 观察网站、应用和游戏的行为，再辅助制作自己的版本。 | 收藏 |
+| [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | 以工具类组织样式的 CSS 框架 | 通过类名组合布局、间距和响应式样式，作为快速实现界面的基础工具。 | 收藏 |
 
 ### 看过没选（2）
 
@@ -366,12 +381,11 @@
 | [jihe520/Agentic-Desktop-Pet](https://github.com/jihe520/Agentic-Desktop-Pet) | 基于 Godot 的 Agent 桌面宠物项目 | 旧试用中透明区域仍拦截点击，未满足鼠标穿透要求。 | 试过 |
 | [nodegui/nodegui](https://github.com/nodegui/nodegui) | 基于 Qt 构建桌面应用的 JavaScript 框架 | 旧调研没找到合适的角色模型接口，相比已有 Qt 方案缺少优势。 | 收藏 |
 
-<details><summary>值得看（6）</summary>
+<details><summary>值得看（5）</summary>
 
 | 项目 | 是什么 | 为什么收藏 | 状态 |
 | --- | --- | --- | --- |
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 给编程助手用的编辑向图表技能，可按站点配色出独立 HTML+SVG | 宣称支持约 45 到 50 种图表，并能导入 Mermaid 和 draw.io；我还没看过。 | 收藏 |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 为界面动效与交互细节提供设计和审查建议的技能 | 做工作台的弹窗、页面切换或点击反馈时，可以按案例检查时长、缓动曲线和交互反馈。 | 收藏 |
 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 拆解知名品牌设计系统的 DESIGN.md 合集 | 把一份 DESIGN.md 放进项目，让编程 Agent 按同一套风格生成界面；我还没看过。 | 收藏 |
 | [yetone/native-feel-skill](https://github.com/yetone/native-feel-skill) | 帮助设计和审查具有原生体验的跨平台桌面应用的技能 | 改 Mac 应用的菜单栏、快捷键和窗口交互时，可以借用它的检查清单。 | 收藏 |
 | [zhiyiYo/PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) | 提供 Fluent 风格界面组件的 Qt 组件库 | 旧调研认为可加快 Qt 界面开发，未确认本人已采用。 | 收藏 |
