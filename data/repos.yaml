@@ -1,4 +1,4 @@
-updated_at: '2026-11-23'
+updated_at: '2026-12-01'
 repos:
 - repo: bagidea/bagidea-office
   category: AI Agent 与框架
@@ -297,8 +297,8 @@ repos:
 - repo: Leonxlnx/taste-skill
   category: Agent 技能与提示词
   tier: 精选
-  what: 帮助编程 Agent 改善视觉设计的技能
-  verdict: 提供设计工程指引，帮助编程 Agent 处理界面细节。
+  what: 帮助编程 Agent 改善网站布局、字体与配图的设计技能
+  verdict: 保留商业网站的排版、真实配图与微交互指引，减少生成页面的模板感。
   status: 收藏
 - repo: mattpocock/skills
   category: Agent 技能与提示词
@@ -321,8 +321,8 @@ repos:
 - repo: pbakaus/impeccable
   category: Agent 技能与提示词
   tier: 精选
-  what: 提供界面审查与设计改进指令的技能库
-  verdict: 用 polish、critique、audit 等指令细化界面设计与审查。
+  what: 提供界面审查、精修指令与质量规则的设计工具
+  verdict: 可对已有页面做 critique、audit 和 polish，并用确定性规则检查常见界面问题。
   status: 收藏
 - repo: wheresryan22/anatomy
   category: Agent 技能与提示词
@@ -1076,9 +1076,9 @@ repos:
   status: 收藏
 - repo: emilkowalski/skills
   category: 设计与前端
-  tier: 值得看
-  what: 为界面动效与交互细节提供设计和审查建议的技能
-  verdict: 做工作台的弹窗、页面切换或点击反馈时，可以按案例检查时长、缓动曲线和交互反馈。
+  tier: 精选
+  what: 为界面与动效提供设计、实现和审查建议的技能
+  verdict: 做弹窗、页面切换或点击反馈时，参考缓动曲线、时长和交互细节的选择依据。
   status: 收藏
 - repo: yetone/native-feel-skill
   category: 设计与前端
@@ -1575,6 +1575,90 @@ repos:
   tier: 值得看
   what: 给编程助手用的编辑向图表技能，可按站点配色出独立 HTML+SVG
   verdict: 宣称支持约 45 到 50 种图表，并能导入 Mermaid 和 draw.io；我还没看过。
+  status: 收藏
+- repo: nextlevelbuilder/ui-ux-pro-max-skill
+  category: Agent 技能与提示词
+  tier: 精选
+  what: 按产品需求组合配色、字体与界面规范的设计技能
+  verdict: 保留按行业和产品风格生成设计系统的思路，作为页面设计规范的参考。
+  status: 收藏
+- repo: penpot/penpot
+  category: 设计与前端
+  tier: 精选
+  what: 可自托管的开源协作设计与原型平台
+  verdict: 用开放标准、设计变量及 Grid/Flex 布局连接设计与开发；[官方演示](https://github.com/user-attachments/assets/7c67fd7c-04d3-4c9b-88ec-b6f5e23f8332)。
+  status: 收藏
+- repo: shadcn-ui/ui
+  category: 设计与前端
+  tier: 精选
+  what: 可直接获取源码并定制的 UI 组件集合
+  verdict: 保留组件源码以便按项目修改，作为搭建自有组件库的起点。
+  status: 收藏
+- repo: tailwindlabs/tailwindcss
+  category: 设计与前端
+  tier: 精选
+  what: 以工具类组织样式的 CSS 框架
+  verdict: 通过类名组合布局、间距和响应式样式，作为快速实现界面的基础工具。
+  status: 收藏
+- repo: radix-ui/primitives
+  category: 设计与前端
+  tier: 精选
+  what: 注重可访问性与定制能力的底层 UI 组件库
+  verdict: 为弹窗、菜单等交互提供基础行为，便于在自有视觉规范上搭建组件。
+  status: 收藏
+- repo: lucide-icons/lucide
+  category: 设计与前端
+  tier: 精选
+  what: 提供多框架包与 SVG 资源的开源图标库
+  verdict: 保留风格统一的线性图标，便于在不同页面和组件间统一视觉语言。
+  status: 收藏
+- repo: motiondivision/motion
+  category: 设计与前端
+  tier: 精选
+  what: 支持 JavaScript、React 和 Vue 的 Web 动画库
+  verdict: 用于弹簧、布局过渡、手势和滚动动效；可参考[官方示例](https://motion.dev/examples)。
+  status: 收藏
+- repo: magicuidesign/magicui
+  category: 设计与前端
+  tier: 精选
+  what: 面向设计工程的 UI 组件集合
+  verdict: 收藏用于官网首屏和展示卡片的动效组件参考；可浏览[官方组件文档](https://magicui.design/docs)。
+  status: 收藏
+- repo: floating-ui/floating-ui
+  category: 设计与前端
+  tier: 精选
+  what: 处理浮层锚点定位、边界碰撞与交互的底层库
+  verdict: 为提示、下拉框和弹出层处理滚动容器与视口边缘的定位问题。
+  status: 收藏
+- repo: emilkowalski/sonner
+  category: 设计与前端
+  tier: 精选
+  what: 面向 React 的 Toast 轻提示组件
+  verdict: 用统一的 Toaster 和 toast 调用组织操作反馈；可看[官方演示](https://sonner.emilkowal.ski/)。
+  status: 收藏
+- repo: clauderic/dnd-kit
+  category: 设计与前端
+  tier: 精选
+  what: 支持多种输入方式与框架的 Web 拖拽工具集
+  verdict: 保留看板、列表排序与多容器拖拽的实现参考，并支持键盘和触屏输入。
+  status: 收藏
+- repo: recharts/recharts
+  category: 设计与前端
+  tier: 精选
+  what: 基于 React 与 D3 的声明式 SVG 图表库
+  verdict: 以可组合组件搭建后台和分析页面的交互图表，便于单独定制坐标轴与提示。
+  status: 收藏
+- repo: storybookjs/storybook
+  category: 设计与前端
+  tier: 精选
+  what: 独立构建、预览、测试和记录 UI 组件的工作台
+  verdict: 把组件状态单独展示，便于调整样式、检查交互并维护组件文档。
+  status: 收藏
+- repo: microsoft/playwright
+  category: 浏览器与自动化
+  tier: 精选
+  what: 驱动 Chromium、Firefox 与 WebKit 的自动化测试框架
+  verdict: 保留真实浏览器交互、截图与端到端回归测试能力，辅助页面和流程验收。
   status: 收藏
 own_projects:
 - repo: bmdy6/bmdy6
