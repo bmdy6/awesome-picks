@@ -14,6 +14,22 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 TIERS = ('精选', '值得看', '看过没选')
 STATUSES = ('在用', '试过', '收藏')
+SECTIONS = {
+    'Agent 与编程工作台': ('agents', ('编程助手与会话工作台', '运行时与多 Agent 编排', '工程技能与上下文管理')),
+    '知识检索与学习': ('knowledge', ('文档知识库与 RAG', '搜索与信息采集', '代码检索与理解', '课程教材与学习工具')),
+    '工程工具与基础设施': ('engineering', ('评测、可观测与安全', '模型推理、路由与接口', '开发协作与命令行')),
+    '自动化与集成': ('automation', ('浏览器与网页操作', '桌面、移动与虚拟机', '平台接口与集成')),
+    '设计与前端': ('frontend', ('设计规范与审查', '原型与基础组件', '交互动效与图表', '预览与验收')),
+    '内容创作与媒体': ('media', ('图片与视觉素材', '视频制作与音频', '3D、CAD 与引擎集成', '内容研究、排版与发布')),
+    '个人应用与生活': ('life', ('写作翻译与日常效率', '求职、任务与家庭管理', '健康、金融与生活参考', '电商运营与交付')),
+    '游戏与趣味': ('games', ('游戏开发与 AI 世界', '桌宠与角色互动', '娱乐内容与资源')),
+}
+# Keep links to the previous twelve top-level sections useful after regrouping.
+LEGACY_ANCHORS = {
+    'agents': (1, 2), 'knowledge': (3, 9), 'engineering': (4, 5),
+    'automation': (6,), 'frontend': (7,), 'media': (8,),
+    'life': (10, 12), 'games': (11,),
+}
 
 
 def single_line_text(value):
@@ -36,7 +52,7 @@ def validate(data):
     require(isinstance(data['updated_at'], str), 'updated_at must be a date string')
     date.fromisoformat(data['updated_at'])
     seen = set()
-    for group, fields in [('repos', {'repo', 'category', 'tier', 'what', 'verdict', 'status'}), ('own_projects', {'repo', 'what'})]:
+    for group, fields in [('repos', {'repo', 'category', 'subcategory', 'tier', 'what', 'verdict', 'status'}), ('own_projects', {'repo', 'what'})]:
         require(isinstance(data[group], list) and data[group], f'{group} must be a nonempty list')
         for row in data[group]:
             optional = {'preview'} if group == 'repos' else set()
@@ -48,6 +64,8 @@ def validate(data):
             seen.add(repo.lower())
             require(repo.lower() != 'eolix/photosuite', 'restricted repository')
             if group == 'repos':
+                require(row['category'] in SECTIONS, f'invalid category: {repo}')
+                require(row['subcategory'] in SECTIONS[row['category']][1], f'invalid subcategory: {repo}')
                 require(row['tier'] in TIERS and row['status'] in STATUSES, f'invalid tier/status: {repo}')
                 require(row['verdict'] != '收藏待试', f'missing reason: {repo}')
                 require(row['what'] != row['verdict'], f'duplicate description/reason: {repo}')
@@ -128,43 +146,67 @@ def sites_section(sites):
 
 def render(data):
     validate(data)
-    repos, own = data['repos'], data['own_projects']
-    categories = list(dict.fromkeys(r['category'] for r in repos))
+    repos = data['repos']
     tiers = Counter(r['tier'] for r in repos)
-    lines = ['# Awesome Picks', '', '我的 GitHub 项目收藏，按用途保留亮点、取舍和使用状态。', '',
+    lines = ['# Awesome Picks', '', '我的 GitHub 项目收藏，按主要用途分类，保留亮点、取舍和使用状态。', '',
              '- **精选**：有主动收藏、star、正面判断或有效试用记录。',
-             '- **值得看**：有阅读、讨论或调研线索，尚未形成采用结论。',
-             '- **看过没选**：保留当时暂缓或不用的理由，只针对原场景。', '',
-             '状态只用 **在用 / 试过 / 收藏**；收藏不代表已试用，历史试用也不代表持续在用。',
-             '“为什么收藏”优先保留已有判断；缺少判断时概括仓库 README 的客观亮点，不代表效果已经验证。', '', *starter_cards(repos), '## 目录', '']
-    lines += [f'- [{category}](#category-{i})' for i, category in enumerate(categories, 1)]
-    lines += ['- [好看的前端页面](#sites)', '- [我自己的项目](#own-projects)', '- [维护方式](#maintenance)', '',
-              f"外部项目 **{len(repos)}** 个：精选 {tiers['精选']}、值得看 {tiers['值得看']}、看过没选 {tiers['看过没选']}；自有公开项目 **{len(own)}** 个。", f"另收好看的前端页面 **{len(data['sites'])}** 个。", f"整理日期：{data['updated_at']}。", '']
-    for i, category in enumerate(categories, 1):
-        lines += [f'<a id="category-{i}"></a>', '', f'## {category}', '']
-        lines += project_previews(r for r in repos if r['category'] == category)
-        for tier in ('精选', '看过没选', '值得看'):
-            rows = [r for r in repos if r['category'] == category and r['tier'] == tier]
+             '- **值得看**：有阅读、讨论或调研线索，折叠展示，尚未形成采用结论。',
+             '- **看过没选**：集中放在文末，保留原场景中暂缓或不用的理由。', '',
+             '主类和子类回答“用它做什么”；CLI、MCP、Skill 等形态不单独分主类。',
+             '状态只用 **在用 / 试过 / 收藏**；阅读优先级与使用状态分别记录，收藏不代表已试用。',
+             '“为什么收藏”优先保留已有判断；缺少判断时概括仓库 README 的客观亮点，不代表效果已经验证。', '',
+             '外部项目按用途查找；[我自己的作品统一看 GitHub 主页](https://github.com/bmdy6)。', '',
+             '## 目录', '']
+    lines += [f'- [{category}](#{slug})' for category, (slug, _) in SECTIONS.items()]
+    lines += ['- [好看的前端页面](#sites)', '- [我自己的项目](#own-projects)',
+              '- [看过没选](#not-selected)', '- [维护方式](#maintenance)', '',
+              f"外部项目 **{len(repos)}** 个：精选 {tiers['精选']}、值得看 {tiers['值得看']}、看过没选 {tiers['看过没选']}。",
+              f"另收好看的前端页面 **{len(data['sites'])}** 个。", f"整理日期：{data['updated_at']}。", '', *starter_cards(repos)]
+    for category, (slug, subcategories) in SECTIONS.items():
+        for number in LEGACY_ANCHORS[slug]:
+            lines += [f'<a id="category-{number}"></a>']
+        lines += [f'<a id="{slug}"></a>', '', f'## {category}', '']
+        if slug == 'frontend':
+            lines += ['从设计规范、原型组件到动效和预览，沿同一条路径查找。真实浏览器流程验收可继续看[自动化与集成中的 Playwright](#automation)。', '']
+        active = [r for r in repos if r['category'] == category and r['tier'] != '看过没选']
+        lines += project_previews(active)
+        for subcategory in subcategories:
+            rows = [r for r in active if r['subcategory'] == subcategory]
             if not rows:
                 continue
-            if tier == '值得看':
-                lines += [f'<details><summary>值得看（{len(rows)}）</summary>', '']
-            else:
-                lines += [f'### {tier}（{len(rows)}）', '']
-            lines += table(rows) + ['']
-            if tier == '值得看':
-                lines += ['</details>', '']
+            lines += [f'### {subcategory}', '']
+            selected = [r for r in rows if r['tier'] == '精选']
+            if selected:
+                lines += [f'**精选（{len(selected)}）**', '', *table(selected), '']
+            candidates = [r for r in rows if r['tier'] == '值得看']
+            if candidates:
+                lines += [f'<details><summary>值得看（{len(candidates)}）</summary>', '', *table(candidates), '', '</details>', '']
     lines += sites_section(data['sites'])
-    lines += ['', '<a id="maintenance"></a>', '', '## 维护方式', '',
+    lines += ['<a id="own-projects"></a>', '', '## 我自己的项目', '',
+              '完整作品目录、使用入口和代表作统一在 [bmdy6 GitHub 主页](https://github.com/bmdy6)维护。', '']
+    rejected = [r for r in repos if r['tier'] == '看过没选']
+    lines += ['<a id="not-selected"></a>', '', '## 看过没选', '',
+              '这些是原场景中的取舍记录，保留理由以便以后重新判断。', '',
+              f'<details><summary>展开暂未采用的项目（{len(rejected)}）</summary>', '']
+    for category, (_, subcategories) in SECTIONS.items():
+        rows = [r for r in rejected if r['category'] == category]
+        if not rows:
+            continue
+        lines += [f'### {category}', '']
+        for subcategory in subcategories:
+            subset = [r for r in rows if r['subcategory'] == subcategory]
+            if subset:
+                lines += [f'#### {subcategory}', '', *table(subset), '']
+    lines += ['</details>', '', '<a id="maintenance"></a>', '', '## 维护方式', '',
               '唯一数据源是 [data/repos.yaml](data/repos.yaml)，请勿手改生成的 README。', '',
-              '新增项目时填写 `repo`、`category`、`tier`、`what`、`verdict`（为什么收藏）、`status`；没有试用证据时状态填“收藏”。', '',
+              '新增外部项目时填写 `repo`、`category`、`subcategory`、`tier`、`what`、`verdict`（为什么收藏）、`status`；主类与子类从上方目录选择，没有试用证据时状态填“收藏”。', '',
+              '每个项目只放一个主要用途，相关场景可加导航链接，不复制条目。自有项目目录由 [GitHub 主页](https://github.com/bmdy6)统一维护；`own_projects` 历史数据保留兼容，不再生成第二份作品列表。', '',
               '好看的前端页面放在 `sites`，填写 `name`、`url`、`style`（风格分组）、`what`（亮点）、`x`（来源帖）；个人主页在参考的加 `homepage_ref`。', '',
               '能用截图讲清用途的项目可加 `preview`。填写公开截图地址 `image`、官方演示链接 `url`、替代文字 `alt` 和图注 `caption`。', '',
-              '```bash', 'python3 -m pip install PyYAML==6.0.3', 'python3 scripts/build_readme.py', 'python3 scripts/build_readme.py --check', '```', '',
-              'CI 校验 YAML 字段与 README 是否同步。公开数据不保存私人路径、浏览记录、会话原文或来源证据字段。', '',
+              '```bash', 'python3 -m pip install PyYAML==6.0.3', 'python3 scripts/build_readme.py',
+              'python3 scripts/build_readme.py --check', 'python3 -m unittest discover -s tests', '```', '',
+              'CI 校验分类字段、条目完整性与 README 是否同步。公开数据不保存私人路径、浏览记录、会话原文或来源证据字段。', '',
               '本清单采用 [CC0-1.0](LICENSE)；所链接项目按各自条款使用。']
-    lines += ['<a id="own-projects"></a>', '', '## 我自己的项目', '', '这里只列公开仓库，不推断使用频率。', '', '| 项目 | 是什么 |', '| --- | --- |']
-    lines += [f"| [{r['repo']}](https://github.com/{r['repo']}) | {cell(r['what'])} |" for r in own]
     return '\n'.join(lines) + '\n'
 
 
