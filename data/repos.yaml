@@ -1781,6 +1781,13 @@ repos:
   what: 以终端界面展示公开金融市场数据的工具
   verdict: 以免费公开市场数据构建键盘驱动的终端式工作台。
   status: 收藏
+- repo: CzzzzzzJ/mdldm-maitian
+  category: 内容创作与媒体
+  subcategory: 内容研究、排版与发布
+  tier: 值得看
+  what: 自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X）
+  verdict: 整合多平台分发、飞书卡片通知与数据大屏，适合参考内容发布自动化方案。
+  status: 收藏
 - repo: shengjidaguai-china/BossHunter
   category: 个人应用与生活
   subcategory: 求职、任务与家庭管理

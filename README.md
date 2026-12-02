@@ -27,7 +27,7 @@
 - [看过没选](#not-selected)
 - [维护方式](#maintenance)
 
-外部项目 **275** 个：精选 85、值得看 163、看过没选 27。
+外部项目 **276** 个：精选 85、值得看 164、看过没选 27。
 另收好看的前端页面 **28** 个。
 整理日期：2026-12-01。
 
@@ -560,11 +560,12 @@
 | --- | --- | --- | --- |
 | [666ghj/BettaFish](https://github.com/666ghj/BettaFish) | 基于多 Agent 的舆情资料分析工具 | 用多个 Agent 组织公开社媒与评论资料的分析。 | 收藏 |
 
-<details><summary>值得看（3）</summary>
+<details><summary>值得看（4）</summary>
 
 | 项目 | 是什么 | 为什么收藏 | 状态 |
 | --- | --- | --- | --- |
 | [BetaStreetOmnis/xhs_ai_publisher](https://github.com/BetaStreetOmnis/xhs_ai_publisher) | 用 AI 生成小红书图文并发布的工具，提供桌面界面和 API | 可生成图文并自动发布到小红书，走的是非官方接口；我还没看过。 | 收藏 |
+| [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) | 自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X） | 整合多平台分发、飞书卡片通知与数据大屏，适合参考内容发布自动化方案。 | 收藏 |
 | [irenerachel/xiaohongshu-layout-factory-skill](https://github.com/irenerachel/xiaohongshu-layout-factory-skill) | 将 IP 素材组织成小红书图集模板的技能 | 从 IP 素材生成专属排版技能、HTML 模板和逐页质检流程。 | 收藏 |
 | [ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel) | 面向小红书、抖音、知乎、B 站等平台的社媒 Agent，可发现热点、创作、发布并回流数据 | 把找热点、写内容、多平台发布和数据回流串成一套，走的是非官方接口；我还没看过。 | 收藏 |
 
