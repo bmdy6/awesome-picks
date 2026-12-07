@@ -22,14 +22,15 @@
 - [内容创作与媒体](#media)
 - [个人应用与生活](#life)
 - [游戏与趣味](#games)
+- [软件与生活服务接入专题：MCP、CLI、Skill](categories/software-integrations/README.md)
 - [好看的前端页面](#sites)
 - [我自己的项目](#own-projects)
 - [看过没选](#not-selected)
 - [维护方式](#maintenance)
 
-外部项目 **276** 个：精选 85、值得看 164、看过没选 27。
+外部项目 **281** 个：精选 90、值得看 164、看过没选 27。
 另收好看的前端页面 **28** 个。
-整理日期：2026-12-01。
+整理日期：2026-12-07。
 
 ## 从这几个开始
 
@@ -336,6 +337,8 @@
 
 ## 自动化与集成
 
+找某个软件的接入方式，可看[软件与生活服务接入专题](categories/software-integrations/README.md)：按餐饮出行、电商、社交、办公、设计、金融、开发等用途分类，区分官方与社区来源、MCP 与 CLI／Skill，并保留接入门槛和文档读取情况。
+
 ### 浏览器与网页操作
 
 **精选（4）**
@@ -381,12 +384,17 @@
 
 ### 平台接口与集成
 
-**精选（2）**
+**精选（7）**
 
 | 项目 | 是什么 | 为什么收藏 | 状态 |
 | --- | --- | --- | --- |
+| [guanmo-ai/awesome-agent-mcp](https://github.com/guanmo-ai/awesome-agent-mcp) | 国内厂商 MCP、CLI 与 Skill 接入导航 | 按软件整理公开文档、授权条件与接入方式，作为软件专题的主要来源。 | 收藏 |
 | [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 从命令行读写 Word、Excel 和 PowerPoint 的工具 | 旧选型明确建议补齐文档生成能力，实际接入与产物质量待验证。 | 收藏 |
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 将网站能力转成可供 Agent 调用的命令行工具 | 把已登录浏览器中的网站操作包装成确定性的 CLI 接口。 | 收藏 |
+| [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | MCP 服务登记与发现目录 | 使用标准元数据发现服务版本和分发入口，登记不等于安全审计。 | 收藏 |
+| [r266-tech/agent-access](https://github.com/r266-tech/agent-access) | 面向中文应用的 CLI 发现与调用入口 | 集中发现微信、豆瓣、大众点评等工具，并标明安装状态与能力边界。 | 收藏 |
+| [VoltAgent/official-mcp-servers](https://github.com/VoltAgent/official-mcp-servers) | 按领域分类的供应商 MCP 目录 | 查找常见国际软件的接入入口，使用前仍需核对原始文档。 | 收藏 |
+| [zackchewa/awesome-china-mcp](https://github.com/zackchewa/awesome-china-mcp) | 中国应用的官方与社区 MCP 索引 | 补充国内应用的社区实现，并区分 MCP、Skill 和仅有 API 的线索。 | 收藏 |
 
 <details><summary>值得看（4）</summary>
 
@@ -911,7 +919,9 @@
 
 ## 维护方式
 
-唯一数据源是 [data/repos.yaml](data/repos.yaml)，请勿手改生成的 README。
+项目收藏与前端页面的数据源是 [data/repos.yaml](data/repos.yaml)，请勿手改生成的 README。
+
+软件接入专题的数据源是 [data/software-integrations.json](data/software-integrations.json)，用 `python3 scripts/build_integrations.py` 生成；加 `--check` 检查同步。公开文档来源与许可单独保存在[专题来源说明](categories/software-integrations/SOURCES.md)。
 
 新增外部项目时填写 `repo`、`category`、`subcategory`、`tier`、`what`、`verdict`（为什么收藏）、`status`；主类与子类从上方目录选择，没有试用证据时状态填“收藏”。
 
@@ -928,6 +938,6 @@ python3 scripts/build_readme.py --check
 python3 -m unittest discover -s tests
 ```
 
-CI 校验分类字段、条目完整性与 README 是否同步。公开数据不保存私人路径、浏览记录、会话原文或来源证据字段。
+CI 校验分类字段、条目完整性与生成页是否同步。公开数据不保存私人路径、私人浏览记录或会话原文；软件专题只保留公开来源链接和文档读取状态。
 
-本清单采用 [CC0-1.0](LICENSE)；所链接项目按各自条款使用。
+本清单原创内容采用 [CC0-1.0](LICENSE)；软件专题引用材料遵循其[上游许可](categories/software-integrations/SOURCES.md)，所链接项目按各自条款使用。

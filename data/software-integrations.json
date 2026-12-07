@@ -1,0 +1,3814 @@
+{
+  "updated_at": "2026-12-07",
+  "categories": {
+    "directories": "聚合目录与发现",
+    "access": "统一调用与服务管理",
+    "life": "餐饮与本地生活",
+    "travel": "地图、天气与出行",
+    "commerce": "电商与商家服务",
+    "social": "内容平台与社交",
+    "office": "办公、协作与消息",
+    "notes": "笔记、文档与网盘",
+    "search": "搜索与网页采集",
+    "research": "学术、法律与企业资料",
+    "design": "设计、图表与三维",
+    "media": "图片、音频与视频",
+    "finance": "金融数据与支付",
+    "dev": "开发、代码与接口",
+    "cloud": "云平台与部署",
+    "data": "数据库与数据工具",
+    "observe": "日志、监控与分析",
+    "browser": "浏览器与自动化",
+    "home": "智能家居与物联网"
+  },
+  "services": [
+    {
+      "id": "amap",
+      "name": "高德地图",
+      "category": "travel",
+      "types": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://developer.amap.com/api/mcp-server/summary",
+      "summary": "地点与天气查询、路线规划、地图生成和地图开发。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://developer.amap.com/api/mcp-server/gettingstarted",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "baidu-map",
+      "name": "百度地图",
+      "category": "travel",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://lbs.baidu.com/docs/ai?title=mcpserver/base",
+      "summary": "地点检索、地理编码与路线规划。",
+      "requirements": "需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://lbs.baidu.com/docs/ai?title=mcpserver%2Fquickstart",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tencent-map",
+      "name": "腾讯地图",
+      "category": "travel",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://lbs.qq.com/service/MCPServer/MCPServerGuide/overview",
+      "summary": "地点搜索、路线规划与位置服务。",
+      "requirements": "需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://lbs.qq.com/service/MCPServer/MCPServerGuide/userGuide",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "didi",
+      "name": "滴滴",
+      "category": "travel",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://mcp.didichuxing.com/",
+      "summary": "叫车、估价与行程查询。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://mcp.didichuxing.com/api",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "meituan",
+      "name": "美团",
+      "category": "commerce",
+      "types": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://developer.meituan.com/ai-hub/mcp-list",
+      "summary": "官方目录包含旅行助手、商家订单、商品库存、团购核销及广告报表等不同 MCP。",
+      "requirements": "需账号授权；需 API Key / Token；需申请开通。",
+      "limitations": "消费者旅行与商家经营是不同服务，逐个核对账号、申请条件和工具范围。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://developer.meituan.com/ai-hub/mcp-list",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "taobao",
+      "name": "淘宝",
+      "category": "commerce",
+      "types": [
+        "Skill",
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://tblifecdn.taobao.com/taobaopc/skills/taobao-native/SKILL.md",
+      "summary": "商品搜索与购物，需安装桌面客户端。",
+      "requirements": "需桌面客户端；需账号授权。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://tblifecdn.taobao.com/taobaopc/skills/taobao-native/SKILL.md",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "mcdonalds-cn",
+      "name": "麦当劳中国",
+      "category": "life",
+      "types": [
+        "MCP"
+      ],
+      "provider": "官方",
+      "url": "https://open.mcd.cn/mcp/doc",
+      "summary": "麦乐送、到店取餐、团餐、积分兑换券和活动日历查询。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/M-China/mcd-mcp-server",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "luckin",
+      "name": "瑞幸",
+      "category": "life",
+      "types": [
+        "MCP",
+        "CLI",
+        "Skill"
+      ],
+      "provider": "官方",
+      "url": "https://open.lkcoffee.com/docs",
+      "summary": "咖啡点单与门店查询。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://open.lkcoffee.com/docs",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "fliggy",
+      "name": "飞猪",
+      "category": "travel",
+      "types": [
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/alibaba-flyai/flyai-skill",
+      "summary": "机票、酒店和景点搜索，返回价格与预订跳转链接。",
+      "requirements": "上游标注可免费使用。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/alibaba-flyai/flyai-skill",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "ly-tmc",
+      "name": "同程商旅",
+      "category": "travel",
+      "types": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://tmc.ly.com/zh/resources/updates/open-mcp-skills-cli",
+      "summary": "企业差旅资源查询、差旅政策校验与方案推荐。",
+      "requirements": "需账号授权；需申请开通。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://tmc.ly.com/zh/resources/updates/open-mcp-skills-cli",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "feishu",
+      "name": "飞书",
+      "category": "office",
+      "types": [
+        "MCP",
+        "CLI",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/larksuite/cli",
+      "summary": "消息、文档、日历与多维表格。",
+      "requirements": "需账号授权。",
+      "limitations": "链接为飞书 CLI；MCP 是另一个官方实现，二者安装和授权方式不同。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/larksuite/lark-openapi-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "dingtalk",
+      "name": "钉钉",
+      "category": "office",
+      "types": [
+        "MCP",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://open.dingtalk.com/document/ai-dev/dingtalk-server-api-mcp-overview",
+      "summary": "消息、文档、表格、日志、日历与待办的查询和操作。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://open.dingtalk.com/document/ai-dev/second-level-node-1",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "wecom",
+      "name": "企业微信",
+      "category": "office",
+      "types": [
+        "CLI",
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://work.weixin.qq.com/nl/index/aicli",
+      "summary": "企业消息、通讯录与办公应用。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://work.weixin.qq.com/nl/index/aicli",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tencent-docs",
+      "name": "腾讯文档",
+      "category": "office",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.qq.com/open/document/mcp/",
+      "summary": "在线文档与表格的读取和编辑。",
+      "requirements": "需账号授权；上游标注可免费使用。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://docs.qq.com/open/document/mcp/",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tencent-meeting",
+      "name": "腾讯会议",
+      "category": "office",
+      "types": [
+        "MCP",
+        "CLI",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/document/product/1095/133826",
+      "summary": "预约和管理会议，读取参会信息、录制、转写与纪要。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/TencentCloud/tencentmeeting-cli",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "wps",
+      "name": "WPS",
+      "category": "office",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://open.wps.cn/documents/app-integration-dev/mcp-server/introduction",
+      "summary": "通过 WPS 365 API 查询和操作企业文档及协作数据。",
+      "requirements": "需账号授权；需申请开通。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://open.wps.cn/documents/app-integration-dev/mcp-server/use-guide",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "kdocs",
+      "name": "金山文档",
+      "category": "office",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://mp.weixin.qq.com/s/7-u1JnWMiChmjiSFu-zlaA",
+      "summary": "搜索、读取和整理云文档，生成文档内容。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://mp.weixin.qq.com/s/7-u1JnWMiChmjiSFu-zlaA",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "yuque",
+      "name": "语雀",
+      "category": "notes",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/yuque/yuque-mcp-server",
+      "summary": "知识库与文档的读写。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/yuque",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "qq-mail",
+      "name": "Agently Mail（QQ 邮箱团队）",
+      "category": "office",
+      "types": [
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/Tencent/AgentlyMail",
+      "summary": "专供 Agent 的邮箱，支持邮件收发、搜索、整理和附件操作。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/Tencent/AgentlyMail",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "weread",
+      "name": "微信读书",
+      "category": "notes",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://weread.qq.com/r/weread-skills",
+      "summary": "书架、笔记与划线。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://weread.qq.com/r/weread-skills",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "ima",
+      "name": "腾讯 ima",
+      "category": "notes",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://ima.qq.com/agent-interface",
+      "summary": "个人知识库的搜索与读写。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://ima.qq.com/agent-interface",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "get-biji",
+      "name": "得到大脑（原 Get 笔记）",
+      "category": "notes",
+      "types": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://www.biji.com/openapi",
+      "summary": "笔记的记录与检索。",
+      "requirements": "需账号授权；会员或付费条件。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://doc.biji.com/docs/FmYfw0yXsiXdTtkVzhLcuX8lnxd",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "flomo",
+      "name": "flomo",
+      "category": "notes",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://help.flomoapp.com/advance/mcp/",
+      "summary": "卡片笔记的记录与检索。",
+      "requirements": "需账号授权；会员或付费条件。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://help.flomoapp.com/advance/mcp/connect-cursor.html",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "yinxiang",
+      "name": "印象笔记",
+      "category": "notes",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://guide.yinxiang.com/docs/yxai/skill.html",
+      "summary": "笔记的创建、搜索与整理。",
+      "requirements": "需账号授权；会员或付费条件。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://guide.yinxiang.com/docs/yxai/skill.html",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "youdao-note",
+      "name": "有道云笔记",
+      "category": "notes",
+      "types": [
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://note.youdao.com/help-center/skill-guide.html",
+      "summary": "笔记读写与搜索、待办管理和网页剪藏。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://note.youdao.com/help-center/cli-install-guide.html",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "quark-drive",
+      "name": "夸克网盘",
+      "category": "notes",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://www.quark.cn/documents/help/quark-drive-skill",
+      "summary": "网盘文件的搜索与管理。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://www.quark.cn/documents/help/quark-drive-skill",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "weiyun",
+      "name": "腾讯微云",
+      "category": "notes",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://www.weiyun.com/act/openclaw",
+      "summary": "网盘文件的搜索与管理。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://www.weiyun.com/act/openclaw",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "baidu-netdisk",
+      "name": "百度网盘",
+      "category": "notes",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://pan.baidu.com/union/doc/mcp-server/使用概述/",
+      "summary": "网盘文件的搜索、上传与管理。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://pan.baidu.com/union/doc/mcp-server/%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97/%E5%9C%A8-agent-%E4%B8%AD%E8%87%AA%E5%AE%9A%E4%B9%89%E4%BD%BF%E7%94%A8/",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "category": "social",
+      "types": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://developer.zhihu.com/docs?key=zhihu_cli",
+      "summary": "搜索知乎与全网、读取热榜和个人内容，检索与上传知识库文件。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://developer.zhihu.com/docs?key=zhihu_cli",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "bocha",
+      "name": "博查搜索",
+      "category": "search",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/BochaAI/bocha-search-mcp",
+      "summary": "面向 AI 的中文网页搜索。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://github.com/BochaAI",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "qcc",
+      "name": "企查查",
+      "category": "research",
+      "types": [
+        "MCP",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://agent.qcc.com/guide",
+      "summary": "企业工商与风险信息查询。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://agent.qcc.com/guide",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tianyancha",
+      "name": "天眼查",
+      "category": "research",
+      "types": [
+        "MCP",
+        "CLI",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/tyc-tech/tyc-cli",
+      "summary": "企业工商与关系信息查询。",
+      "requirements": "需账号授权。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://www.tianyancha.com/ai/guide.md",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "douyin-open",
+      "name": "抖音开放平台",
+      "category": "social",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://developer.open-douyin.com/docs/resource/zh-CN/dop/ability/mcp-service/mcp-service-desc",
+      "summary": "接入抖音官方视频与图文搜索、跳转链接和经营任务等能力。",
+      "requirements": "需账号授权；需申请开通。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://developer.open-douyin.com/docs/resource/zh-CN/dop/ability/mcp-service/mcp-service-desc",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "oceanengine",
+      "name": "巨量引擎",
+      "category": "social",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://open.oceanengine.com/mcp?app_id=1841425772187712",
+      "summary": "查询授权的巨量广告账户、投放指标与报表数据。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://open.oceanengine.com/mcp?app_id=1841425772187712",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "mastergo",
+      "name": "MasterGo",
+      "category": "design",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://mastergo.com/help/ai-features/magic-mcp.html",
+      "summary": "读取设计稿，辅助生成代码。",
+      "requirements": "需账号授权；会员或付费条件；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://mastergo.com/help/ai-features/magic-mcp.html",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "modao",
+      "name": "墨刀",
+      "category": "design",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://modao.cc/feature/ai-mcp.html",
+      "summary": "生成和修改原型、PRD、应用与图片，读取并导出已有原型。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://modao.cc/feature/ai-mcp.html",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "pixso",
+      "name": "Pixso",
+      "category": "design",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://pixso.net/developer/zh/mcp/remote-mcp.html",
+      "summary": "读写设计稿、样式和变量，支持设计转代码与代码转设计。",
+      "requirements": "需账号授权；会员或付费条件。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://pixso.net/developer/zh/mcp/tools.html",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "kling",
+      "name": "可灵",
+      "category": "media",
+      "types": [
+        "MCP",
+        "CLI",
+        "Skill"
+      ],
+      "provider": "官方",
+      "url": "https://github.com/klingai-tech/skills",
+      "summary": "AI 视频与图片生成。",
+      "requirements": "需账号授权。",
+      "limitations": "官方托管 MCP、CLI 与 Skill 为不同路径；国内和国际账户及额度分开。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://klingai.com/app/mcp",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "category": "media",
+      "types": [
+        "MCP",
+        "CLI",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/MiniMax-AI/MiniMax-MCP",
+      "summary": "语音合成与克隆、图片和视频生成，CLI 另提供文本与搜索。",
+      "requirements": "需账号授权；需 API Key / Token；会员或付费条件。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/MiniMax-AI/MiniMax-MCP",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "netease-music",
+      "name": "网易云音乐",
+      "category": "media",
+      "types": [
+        "CLI",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://music.163.com/st/ncmcli",
+      "summary": "音乐搜索与播放、歌单管理、网盘上传和图文笔记发布。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://music.163.com/st/ncmcli",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "alipay",
+      "name": "支付宝",
+      "category": "finance",
+      "types": [
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://aipay.alipay.com/merchant-guide",
+      "summary": "支付授权、交易支付与状态查询，辅助应用收款接入。",
+      "requirements": "需账号授权。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://aipay.alipay.com/merchant-guide",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "wechat-pay",
+      "name": "微信支付",
+      "category": "finance",
+      "types": [
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4019638116",
+      "summary": "提供支付接入指导、工程编码与查单排障；读资料无需商户凭据，真实查单需授权。",
+      "requirements": "授权与费用请核对接入文档。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/wechatpay-apiv3/wechatpay-skills/blob/main/wechatpay-payment-integration/references/APIv3%E6%8E%A5%E5%8F%A3%E5%8A%A8%E6%80%81%E6%8E%92%E9%9A%9C.md",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "unionpay",
+      "name": "银联",
+      "category": "finance",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://open.unionpay.com/tjweb/solution/detail?solId=613",
+      "summary": "让智能体通过 MCP 接入银联支付服务。",
+      "requirements": "需账号授权；需申请开通。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://yun.unionpay.com/solution/page/mcp",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "ifind",
+      "name": "同花顺 iFinD",
+      "category": "finance",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://mcp.51ifind.com/",
+      "summary": "查询行情、财务、公告、宏观等金融数据。",
+      "requirements": "需账号授权；需 API Key / Token；会员或付费条件。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://s.thsi.cn/cd/ifind-java-ds-bff-web-container/ifind-mcp-web/llms-full.txt",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "iwencai",
+      "name": "同花顺问财",
+      "category": "finance",
+      "types": [
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://search.10jqka.com.cn/skillhub",
+      "summary": "通过官方技能查询行情、公告、研报和宏观数据，进行条件筛选。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://www.iwencai.com/skillhub/static/0.0.4/download_and_install.sh",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "eastmoney-miaoxiang",
+      "name": "东方财富妙想",
+      "category": "finance",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://ai.eastmoney.com/skills",
+      "summary": "金融资讯与数据分析、选股，以及自选和模拟组合管理。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://ai.eastmoney.com/skills",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "aliyun",
+      "name": "阿里云",
+      "category": "cloud",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://help.aliyun.com/zh/openapi/user-guide/openapi-mcp-server-guide",
+      "summary": "通过 MCP 与官方 Skill 查询、诊断和管理云资源。",
+      "requirements": "需账号授权。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/aliyun/alibabacloud-aiops-skills",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tencent-cloud",
+      "name": "腾讯云",
+      "category": "cloud",
+      "types": [
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/document/product/1278/131433",
+      "summary": "云资源查询与管理。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://cloud.tencent.com/document/product/1278/131433",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "huawei-cloud",
+      "name": "华为云",
+      "category": "cloud",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/huaweicloud/huaweicloud-mcp",
+      "summary": "云资源查询与管理。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/huaweicloud/huaweicloud-mcp/tree/main/server/mcp_server_rfs",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "volcengine",
+      "name": "火山引擎",
+      "category": "cloud",
+      "types": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/volcengine/mcp-server",
+      "summary": "通过 MCP、ve CLI 与产品 Skill 查询、诊断、部署和管理云资源。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/volcengine/volcengine-cli",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "baidu-cloud",
+      "name": "百度智能云",
+      "category": "cloud",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://ai.baidu.com/ai-doc/REFERENCE/mm9tjwod0",
+      "summary": "通过 MCP 与 Skill 使用文字识别、文档解析、搜索、图像和语音能力。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://ai.baidu.com/ai-doc/REFERENCE/mm9tjwod0",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "qiniu",
+      "name": "七牛云",
+      "category": "cloud",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/qiniu/qiniu-mcp-server",
+      "summary": "对象存储读写、图片处理、CDN 刷新预取与直播管理。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://developer.qiniu.com/kodo/12914/mcp-aimodel-kodo",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "zhipu",
+      "name": "智谱",
+      "category": "search",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.bigmodel.cn/cn/coding-plan/mcp/search-mcp-server",
+      "summary": "联网搜索与实时信息检索，面向 GLM Coding Plan 用户。",
+      "requirements": "需账号授权；会员或付费条件；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://docs.bigmodel.cn/cn/coding-plan/mcp/search-mcp-server",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "gitee",
+      "name": "Gitee",
+      "category": "dev",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://gitee.com/oschina/mcp-gitee",
+      "summary": "代码仓库、Issue 与 PR 管理。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://gitee.com/oschina/mcp-gitee",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "jihulab",
+      "name": "极狐 GitLab",
+      "category": "dev",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.gitlab.cn/docs/jh/user/model_context_protocol/mcp_server/",
+      "summary": "代码仓库与 DevOps 管理。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://docs.gitlab.cn/docs/jh/user/model_context_protocol/mcp_server/",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "lexiang",
+      "name": "腾讯乐享",
+      "category": "notes",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/tencent-lexiang/lexiang-mcp-skill",
+      "summary": "搜索和编辑知识库文档、智能表格，管理文件并导入会议资料。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/tencent-lexiang/lexiang-mcp-skill",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "textin",
+      "name": "TextIn",
+      "category": "notes",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://www.textin.com/news/20250707161156842",
+      "summary": "识别图片与文档文字，提取字段表格，并把文档转换为 Markdown。",
+      "requirements": "需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/intsig-textin/textin-mcp",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "edgeone-makers",
+      "name": "腾讯 EdgeOne Makers",
+      "category": "cloud",
+      "types": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://edgeone.cloud.tencent.com/pages/document/173172415568367616",
+      "summary": "部署静态网站、全栈应用与 Agent 项目，并生成公开访问链接。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://edgeone.cloud.tencent.com/pages/document/173172415568367616",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "apifox",
+      "name": "Apifox",
+      "category": "dev",
+      "types": [
+        "MCP",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.apifox.com/apifox-mcp-server",
+      "summary": "读取接口文档，并通过命令行运行接口测试。",
+      "requirements": "授权与费用请核对接入文档。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://docs.apifox.com/6327888m0",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "caiyun-weather",
+      "name": "彩云天气",
+      "category": "travel",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/caiyunapp/mcp-caiyun-weather",
+      "summary": "查询实时天气、逐小时预报、空气质量与天气预警。",
+      "requirements": "需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/caiyunapp/mcp-caiyun-weather",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "variflight",
+      "name": "飞常准",
+      "category": "travel",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://ai.variflight.com/zh/docs/aviation",
+      "summary": "查询航班动态、中转方案、机票价格、机场天气与飞机位置。",
+      "requirements": "需 API Key / Token；需账号授权；会员或付费条件。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://ai.variflight.com/zh/docs/aviation",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tuniu",
+      "name": "途牛",
+      "category": "travel",
+      "types": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://open.tuniu.com/mcp/docs/guide/mcp-auth.html",
+      "summary": "搜索并预订酒店、机票、火车票、门票、邮轮与度假产品。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/tuniucorp/tuniu-cli",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "capybrowser",
+      "name": "百智云浏览器",
+      "category": "browser",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://capybrowser.app.baizhi.cloud/docs/installation.md",
+      "summary": "创建和管理云端浏览器运行与存档，配合 CDP 操作网页。",
+      "requirements": "需 API Key / Token；会员或付费条件。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://capybrowser.app.baizhi.cloud/docs/installation.md",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "aihot",
+      "name": "AIHOT",
+      "category": "search",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://aihot.news/agent?tab=mcp",
+      "summary": "检索中文 AI 资讯、热点事件时间线及日报、周报和月报。",
+      "requirements": "上游标注可免费使用。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://aihot.news/agent?tab=mcp",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "mineru",
+      "name": "MinerU",
+      "category": "notes",
+      "types": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/opendatalab/MinerU-Ecosystem",
+      "summary": "将 PDF、Office、图片与网页解析为 Markdown 和结构化数据。",
+      "requirements": "上游标注可免费使用；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/opendatalab/MinerU-Ecosystem",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "dida",
+      "name": "滴答清单",
+      "category": "office",
+      "types": [
+        "MCP",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://help.dida365.com/articles/7438132116019216384",
+      "summary": "查询和管理任务、清单、习惯、专注记录与纪念日。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://help.dida365.com/articles/7438132116019216384",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "feishu-project",
+      "name": "飞书项目",
+      "category": "office",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://project.feishu.cn/b/helpcenter/1ykiuvvj/wzb3ycsc",
+      "summary": "按账号权限查询和更新项目、工作项及相关项目数据。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://project.feishu.cn/b/helpcenter/1ykiuvvj/wzb3ycsc",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "doc2x",
+      "name": "Doc2X",
+      "category": "notes",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://doc2x.noedgeai.com/help/en/api/doc2x-mcp.html",
+      "summary": "解析 PDF 和图片，提取公式表格，并导出 Markdown、Word 等文件。",
+      "requirements": "需 API Key / Token；会员或付费条件。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://doc2x.noedgeai.com/help/en/api/doc2x-mcp.html",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "jiandaoyun",
+      "name": "简道云",
+      "category": "office",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://hc.finecloud.com/app/open/25090",
+      "summary": "查询应用、表单数据和待办，并向获授权的表单新增数据。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://hc.finecloud.com/app/open/25090",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "jinshuju",
+      "name": "金数据",
+      "category": "office",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://open.jinshuju.net/mcp/",
+      "summary": "查询、创建和修改表单，读写提交数据并上传图片与附件。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://open.jinshuju.net/mcp/",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "sealos",
+      "name": "Sealos",
+      "category": "cloud",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://sealos.io/docs/AI/mcp/",
+      "summary": "创建开发环境，管理数据库，查询账单、性能监控与日志。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://sealos.io/docs/AI/mcp/",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "rongcloud",
+      "name": "融云",
+      "category": "cloud",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/rongcloud/rongcloud-server-mcp-python",
+      "summary": "管理即时通讯用户与群组，发送消息并查询聊天记录。",
+      "requirements": "需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://github.com/rongcloud",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "lava",
+      "name": "熔岩",
+      "category": "finance",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://lava.ai-dolphin.com/subscribe/docs",
+      "summary": "查询 A 股个股与概念板块的消息热度、机构覆盖和首提线索。",
+      "requirements": "需 API Key / Token；需账号授权；会员或付费条件。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://lava.ai-dolphin.com/subscribe/docs",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "yuandian",
+      "name": "华宇元典",
+      "category": "research",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://open.chineselaw.com/mcp-config/",
+      "summary": "检索法律法规、案例、企业和证券合规资料，并校验法律幻觉。",
+      "requirements": "需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://open.chineselaw.com/mcp-config/",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "patsnap",
+      "name": "智慧芽",
+      "category": "research",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://open.zhihuiya.com/devportal/guides/mcp-installation",
+      "summary": "检索专利与科技情报，并使用专利分析和研发研究工作流。",
+      "requirements": "需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://open.zhihuiya.com/devportal/guides/mcp-installation",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "libtv",
+      "name": "LibTV",
+      "category": "media",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/libtv-labs/libtv-skills",
+      "summary": "通过创作会话生成图片和视频，上传资料并查询和下载生成结果。",
+      "requirements": "需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://github.com/libtv-labs",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "flova",
+      "name": "Flova",
+      "category": "media",
+      "types": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://www.flova.ai/zh-CN/docs/features/cli/",
+      "summary": "创建和续作视频项目，上传素材、推进创作、管理 Skill 并导出成片。",
+      "requirements": "需账号授权；会员或付费条件。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://www.flova.ai/zh-CN/docs/features/cli/",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "meshy",
+      "name": "Meshy",
+      "category": "design",
+      "types": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.meshy.ai/zh/webapp/plugins/deepseek-harness/introduction",
+      "summary": "生成和编辑三维模型、纹理与动画，准备可打印的三维文件。",
+      "requirements": "需账号授权；需 API Key / Token；会员或付费条件。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://docs.meshy.ai/zh/webapp/plugins/deepseek-harness/introduction",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "antv",
+      "name": "AntV",
+      "category": "design",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/antvis/mcp-server-chart",
+      "summary": "把结构化数据生成为图表，并按分析场景选择适合的可视化形式。",
+      "requirements": "上游标注可免费使用。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/antvis/mcp-server-chart",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "metaso",
+      "name": "秘塔 AI 搜索",
+      "category": "search",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://metaso.cn/search-api/playground",
+      "summary": "搜索网页并读取内容，为研究和问答提供外部资料。",
+      "requirements": "需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://metaso.cn/search-api/playground",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "kuaidi100",
+      "name": "快递100",
+      "category": "commerce",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://api.kuaidi100.com/document/how-to-use-mcp-service",
+      "summary": "查询物流轨迹、预估运费与时效，并支持获授权的上门取件下单。",
+      "requirements": "需 API Key / Token；需账号授权；需申请开通。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://api.kuaidi100.com/document/how-to-use-mcp-service",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "pushplus",
+      "name": "pushplus 推送加",
+      "category": "office",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://www.pushplus.plus/doc/guide/mcp.html",
+      "summary": "向微信、邮箱等渠道推送消息，管理订阅设置并发起积分提现。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://www.pushplus.plus/download.html",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "niutrans",
+      "name": "小牛翻译",
+      "category": "research",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/NiuTrans/MCP-TextTranslation",
+      "summary": "翻译文本，并查询支持的语言名称与代码。",
+      "requirements": "需 API Key / Token；上游标注可免费使用。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://github.com/NiuTrans",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "aippt",
+      "name": "AiPPT",
+      "category": "design",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://open.aippt.cn/docs/zh/claw/docs.html",
+      "summary": "从主题、文本、文档或链接生成演示文稿，并下载 PPTX 文件。",
+      "requirements": "需申请开通；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://open.aippt.cn/docs/zh/claw/docs.html",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "meituhub",
+      "name": "美图 MeituHub",
+      "category": "media",
+      "types": [
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://www.meituhub.com/zh-cn/docs?id=150",
+      "summary": "用命令行调用图片、视频和音频创作能力，支持本地批量处理。",
+      "requirements": "需 API Key / Token；会员或付费条件。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://www.meituhub.com/zh-cn/docs?id=150",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "guosen",
+      "name": "国信证券小信",
+      "category": "finance",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://www.guosen.com.cn/gs/xxskills/index.html",
+      "summary": "查询宏观、行情与财务数据，进行基金对比、选股和 ETF 筛选。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://www.guosen.com.cn/gs/xxskills/index.html",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "cloudbase",
+      "name": "腾讯云开发 CloudBase",
+      "category": "cloud",
+      "types": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/",
+      "summary": "管理云数据库、云函数、存储和应用部署，并提供开发工作流。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/TencentCloudBase/CloudBase-AI-ToolKit",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "greptimedb",
+      "name": "GreptimeDB",
+      "category": "data",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.greptime.cn/user-guide/integrations/mcp/",
+      "summary": "查询和分析时序、日志与链路数据，并可按配置管理数据流水线。",
+      "requirements": "授权与费用请核对接入文档。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://docs.greptime.cn/user-guide/integrations/mcp/",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "milvus",
+      "name": "Milvus／Zilliz",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://milvus.io/docs/milvus_and_mcp.md",
+      "summary": "检索向量数据，查询数据库结构，并管理集合和数据。",
+      "requirements": "授权与费用请核对接入文档。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/zilliztech/mcp-server-milvus",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "apisix",
+      "name": "API7 APISIX",
+      "category": "dev",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.api7.ai/apisix/reference/apisix-mcp",
+      "summary": "查询和管理 API 网关路由、上游、插件、消费者与证书配置。",
+      "requirements": "需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://docs.api7.ai/apisix/reference/apisix-mcp",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "higress",
+      "name": "Higress",
+      "category": "dev",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/higress-group/higress-ops-mcp-server",
+      "summary": "通过 MCP 查询和管理 Higress 网关的路由、服务与配置。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://github.com/higress-group",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "esp-rainmaker",
+      "name": "乐鑫 ESP RainMaker",
+      "category": "home",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://mcp.espressif.com/",
+      "summary": "查询和控制物联网设备，设置设备参数并管理自动化日程。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://mcp.espressif.com/",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tidb",
+      "name": "TiDB",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.pingcap.com/zh/ai/tidb-mcp-claude-desktop/",
+      "summary": "用自然语言查询和修改数据库，管理表结构与数据库用户。",
+      "requirements": "授权与费用请核对接入文档。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://docs.pingcap.com/zh/ai/tidb-mcp-claude-desktop/",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "dolphindb",
+      "name": "DolphinDB",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.dolphindb.cn/zh/mcp/mcp_use_guide.html",
+      "summary": "把数据库函数接为 MCP 工具，执行数据分析、指标选股和策略回测。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://docs.dolphindb.cn/zh/mcp/mcp_use_guide.html",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tapd",
+      "name": "腾讯 TAPD",
+      "category": "office",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/developer/mcp/server/11474",
+      "summary": "查询和管理需求、任务、缺陷、迭代及评论。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://cloud.tencent.com/developer/mcp/server/11474",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tencent-tca",
+      "name": "腾讯云代码分析 TCA",
+      "category": "dev",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/developer/mcp/server/11709",
+      "summary": "发起代码分析，查询代码质量、安全缺陷与分析报告。",
+      "requirements": "需账号授权；需 API Key / Token；需申请开通。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://cloud.tencent.com/developer/mcp/server/11709",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tdesign",
+      "name": "腾讯 TDesign",
+      "category": "dev",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/developer/mcp/server/11721",
+      "summary": "检索组件列表、文档、DOM 结构和版本变更，辅助界面开发。",
+      "requirements": "上游标注可免费使用。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/TencentCloudCommunity/mcp-server/tree/main/src/tdesign-mcp-server",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "coding",
+      "name": "腾讯 CODING DevOps",
+      "category": "dev",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/developer/mcp/server/11722",
+      "summary": "管理研发项目、工作项、代码仓库与合并请求。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://cloud.tencent.com/developer/mcp/server/11722",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "dnspod",
+      "name": "腾讯 DNSPod",
+      "category": "cloud",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/developer/mcp/server/11743",
+      "summary": "查询与管理 DNS 域名，读取解析记录和解析用量。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://cloud.tencent.com/developer/mcp/server/11743",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "hunyuan-image",
+      "name": "腾讯混元生图",
+      "category": "media",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/developer/mcp/server/11765",
+      "summary": "生成图片、图生图、扩图与清晰度增强。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://cloud.tencent.com/developer/mcp/server/11765",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "yuanbao-search",
+      "name": "腾讯元宝搜索",
+      "category": "search",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/developer/mcp/server/11764",
+      "summary": "检索实时网页与垂直信息，可限定站点、时效和结果数量。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://cloud.tencent.com/developer/mcp/server/11764",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tencent-wedata",
+      "name": "腾讯 WeData 指标语义层",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/developer/mcp/server/11763",
+      "summary": "通过企业元数据与语义层检索数据资产和查询业务数据。",
+      "requirements": "需账号授权；需 API Key / Token；需申请开通。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://cloud.tencent.com/document/product/1267/126220",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tencent-cos",
+      "name": "腾讯云对象存储 COS",
+      "category": "cloud",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/Tencent/cos-mcp",
+      "summary": "上传、下载和检索云端文件，处理图片、视频与文档。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://cloud.tencent.com/developer/mcp/server/11472",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tencent-cls",
+      "name": "腾讯云日志服务 CLS",
+      "category": "observe",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/document/product/614/118699",
+      "summary": "搜索和分析日志、查询监控指标与告警记录。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/Tencent/cls-mcp-server",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "volc-bytehouse",
+      "name": "火山引擎 ByteHouse",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/volcengine/mcp-server/tree/main/server/mcp_server_bytehouse",
+      "summary": "查询数据库与表结构，执行数据查询及 DML、DDL 语句。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/volcengine/mcp-server/tree/main/server/mcp_server_bytehouse",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "volc-veimagex",
+      "name": "火山引擎 veImageX",
+      "category": "media",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/volcengine/mcp-server/tree/main/server/mcp_server_veimagex",
+      "summary": "查询和上传图片资产，生成图片、增强画质、扩图与文字识别。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/volcengine/mcp-server/tree/main/server/mcp_server_veimagex",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "volc-browser-use",
+      "name": "火山引擎 veFaaS Browser-Use",
+      "category": "browser",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/volcengine/mcp-server/tree/main/server/mcp_server_vefaas_browser_use",
+      "summary": "发起云端浏览器操作任务，查询任务状态和结果。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/volcengine/mcp-server/tree/main/server/mcp_server_vefaas_browser_use",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "xfyun",
+      "name": "讯飞云",
+      "category": "cloud",
+      "types": [
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://www.xfyun.cn/xfyun-cli/doc",
+      "summary": "管理讯飞应用与用量，调用语音、OCR、翻译、图片和数字人等能力。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://www.xfyun.cn/xfyun-cli/doc",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "aliyun-bailian",
+      "name": "阿里云百炼",
+      "category": "cloud",
+      "types": [
+        "Skill",
+        "CLI"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.agent.bailian.aliyun.com/en/bailian-cli/getting-started/installation",
+      "summary": "调用图像、视频等模型能力，管理百炼应用、任务和平台资源。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://docs.agent.bailian.aliyun.com/en/bailian-cli/getting-started/installation",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "ctrip-business",
+      "name": "携程商旅",
+      "category": "travel",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://openapi.ctripbiz.com/#/advertise/mcp",
+      "summary": "查询差旅政策、机票酒店与行程方案，读取差旅和合规数据。",
+      "requirements": "需账号授权；需申请开通。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://ct.ctrip.com/thinktanks/235566117077549",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "aliyun-sls",
+      "name": "阿里云日志服务 SLS",
+      "category": "observe",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://help.aliyun.com/en/sls/sls-mcp-server",
+      "summary": "检索日志项目与 LogStore，查询分析日志并诊断告警。",
+      "requirements": "需账号授权。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://help.aliyun.com/en/sls/sls-mcp-server",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "aliyun-dms",
+      "name": "阿里云 DMS Agent 数据网关",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://help.aliyun.com/zh/dms/use-cases/migrate-from-dms-mcp-to-agent-data-gateway-mcp",
+      "summary": "发现数据库资产、查询权限与知识，按授权执行 SQL。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://help.aliyun.com/zh/dms/use-cases/migrate-from-dms-mcp-to-agent-data-gateway-mcp",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "baidu-search",
+      "name": "百度 AI 搜索",
+      "category": "search",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.baidu.com/doc/BAIDU_AI_SEARCH/index.html",
+      "summary": "搜索实时网页、图片和视频，并按站点或结果类型筛选。",
+      "requirements": "需账号授权。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://cloud.baidu.com/doc/qianfan/s/tmh4stryt",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "baidu-baike",
+      "name": "百度百科",
+      "category": "search",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.baidu.com/product-s/qianfan_home",
+      "summary": "查询百科词条义项、详情和秒懂百科视频。",
+      "requirements": "授权与费用请核对接入文档。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-04",
+      "documentation": "https://cloud.baidu.com/doc/qianfan/s/tmh4stryt",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "aliyun-oss",
+      "name": "阿里云对象存储 OSS",
+      "category": "cloud",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://help.aliyun.com/zh/oss/developer-reference/oss-mcp-server-alpha",
+      "summary": "通过 MCP 查询 OSS 存储空间列表、属性、容量与文件数量。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://help.aliyun.com/zh/oss/developer-reference/oss-mcp-server-alpha",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "oceanbase",
+      "name": "OceanBase",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/oceanbase/awesome-oceanbase-mcp/tree/main/src/oceanbase_mcp_server",
+      "summary": "执行数据库 SQL，查询租户与诊断信息，并支持全文、向量检索及可选记忆管理。",
+      "requirements": "授权与费用请核对接入文档。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://www.oceanbase.com/docs/common-oceanbase-database-cn-1000000005282562",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tencent-postgresql",
+      "name": "腾讯云数据库 PostgreSQL",
+      "category": "data",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://developer.cloud.tencent.com/mcp/server/11830",
+      "summary": "查询与管理 PostgreSQL 云实例、数据库、备份及监控，并提供运维诊断 Skill。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/TencentCloudCommunity/mcp-server/tree/main/src/postgres/skills",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tencent-vectordb",
+      "name": "腾讯云向量数据库 VectorDB",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/developer/mcp/server/11771",
+      "summary": "查询向量数据库实例列表、安全组和维护时间窗。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://cloud.tencent.com/developer/mcp/server/11771",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tencent-ckafka",
+      "name": "腾讯云消息队列 CKafka",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/developer/mcp/server/11776",
+      "summary": "查询 CKafka 主题、消息、消费分组及实例信息。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://cloud.tencent.com/developer/mcp/server/11776",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tencent-redis",
+      "name": "腾讯云数据库 Redis",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://cloud.tencent.com/developer/mcp/server/11755",
+      "summary": "查询 Redis 实例、备份和慢日志，创建实例及管理参数与安全组。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://cloud.tencent.com/developer/mcp/server/11755",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "aliyun-rds-copilot",
+      "name": "阿里云 RDS Copilot",
+      "category": "data",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://skills.aliyun.com/skills/alibabacloud-rds-copilot",
+      "summary": "查询 RDS 运维知识、SQL 优化建议和故障诊断结果。",
+      "requirements": "需账号授权。",
+      "limitations": "主要为查询；部分 CLI / Skill 可能有不同能力。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://raw.githubusercontent.com/aliyun/alibabacloud-aiops-skills/master/skills/database/rds/alibabacloud-rds-copilot/SKILL.md",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "aliyun-pai-dlc",
+      "name": "阿里云 PAI-DLC",
+      "category": "cloud",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://skills.aliyun.com/skills/alibabacloud-pai-dlc-job",
+      "summary": "创建、查询、更新和停止分布式训练任务，查看日志、事件与计算健康检查。",
+      "requirements": "需账号授权。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://raw.githubusercontent.com/aliyun/alibabacloud-aiops-skills/master/skills/aiml/learn/alibabacloud-pai-dlc-job/SKILL.md",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "aliyun-dataworks",
+      "name": "阿里云 DataWorks",
+      "category": "data",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://skills.aliyun.com/skills/alibabacloud-dataworks-datastudio-develop",
+      "summary": "创建、配置和发布数据开发节点与工作流，管理资源和 UDF。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://raw.githubusercontent.com/aliyun/alibabacloud-aiops-skills/master/skills/analyticscomputing/dide/alibabacloud-dataworks-datastudio-develop/SKILL.md",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "aliyun-lindorm",
+      "name": "阿里云 Lindorm",
+      "category": "data",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://skills.aliyun.com/skills/alibabacloud-lindorm-agent-skill",
+      "summary": "管理多模数据库实例，分析监控、性能和连接问题，辅助 SQL 与检索开发。",
+      "requirements": "需账号授权。",
+      "limitations": "可能涉及订单、支付或付费资源，接入前核对具体工具。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://raw.githubusercontent.com/aliyun/alibabacloud-aiops-skills/master/skills/database/hitsdb/alibabacloud-lindorm-agent-skill/SKILL.md",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "aliyun-ims",
+      "name": "阿里云智能媒体服务 IMS",
+      "category": "media",
+      "types": [
+        "Skill"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://skills.aliyun.com/skills/alibabacloud-video-translation",
+      "summary": "提取视频字幕并翻译，支持语音合成和配音替换。",
+      "requirements": "需账号授权。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://raw.githubusercontent.com/aliyun/alibabacloud-aiops-skills/master/skills/mediaservices/ice/alibabacloud-video-translation/SKILL.md",
+      "verification": "目录收录；页面待复核",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "volcengine-vod",
+      "name": "火山引擎视频点播",
+      "category": "media",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.volcengine.com/docs/video_on_demand/VODMCPAccessGuide",
+      "summary": "通过 MCP 裁剪、拼接视频，添加字幕并处理媒资。",
+      "requirements": "需账号授权；需 API Key / Token。",
+      "limitations": "含写入或配置变更，需核对工具权限。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp/blob/95702f3b1cf610336ccd885090fcac251ece912a/data/services.json",
+      "source_date": "2026-11-05",
+      "documentation": "https://github.com/volcengine/mcp-server/blob/main/server/mcp_server_vod/README_zh.md",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "opencli",
+      "name": "OpenCLI",
+      "category": "access",
+      "types": [
+        "CLI",
+        "Skill"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "summary": "用统一命令调用大众点评、B站、知乎、小红书等网站，并提供通用浏览器操作。",
+      "requirements": "浏览器类命令需要 Chrome、桥接扩展及对应网站登录；各适配器能力不同。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/jackwener/OpenCLI",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/jackwener/OpenCLI",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "agent-access",
+      "name": "Agent Access",
+      "category": "access",
+      "types": [
+        "CLI",
+        "Skill"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/r266-tech/agent-access",
+      "summary": "发现和调用微信、小宇宙、豆瓣、大众点评、小红书等 companion CLI。",
+      "requirements": "部分工具内置，部分需单独安装；有能力契约不等于已安装可用。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/r266-tech/agent-access",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/r266-tech/agent-access",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "dp-mcp",
+      "name": "大众点评 · dp-mcp",
+      "category": "life",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/qianwj/dp-mcp",
+      "summary": "按城市搜索商户，读取店铺详情与精选评价，检查登录会话。",
+      "requirements": "Node.js 与本机浏览器登录；验证码需要人工处理。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/qianwj/dp-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/qianwj/dp-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "smart-luckin",
+      "name": "瑞幸 · smart-luckin",
+      "category": "life",
+      "types": [
+        "CLI"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/AD207warlord/smart-luckin",
+      "summary": "基于瑞幸官方 MCP 封装菜单搜索、规格选择和点单命令。",
+      "requirements": "复用官方授权；社区 CLI，不是额外的官方 MCP；外送支持须看当前限制。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/AD207warlord/smart-luckin",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/AD207warlord/smart-luckin",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "openluckin",
+      "name": "瑞幸 · OpenLuckin",
+      "category": "life",
+      "types": [
+        "CLI",
+        "Skill"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/shupianx/openluckin",
+      "summary": "把瑞幸门店查询和咖啡点单流程封装给 Agent。",
+      "requirements": "非官方工具；需要瑞幸授权，订单与付款分开确认。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/shupianx/openluckin",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/shupianx/openluckin",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "train-12306",
+      "name": "12306 火车票",
+      "category": "travel",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/Joooook/12306-mcp",
+      "summary": "查询列车、余票、票价和中转方案。",
+      "requirements": "社区查询工具；不能据此推断支持购票与支付。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/Joooook/12306-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/Joooook/12306-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "category": "social",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+      "summary": "登录后搜索和读取笔记，发布图文或视频并操作互动。",
+      "requirements": "需要平台登录；读取、发布和互动属于不同权限与动作。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/xpzouying/xiaohongshu-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/xpzouying/xiaohongshu-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "rednote",
+      "name": "小红书 · RedNote-MCP",
+      "category": "social",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/iFurySt/RedNote-MCP",
+      "summary": "通过浏览器接入小红书内容搜索、阅读等能力。",
+      "requirements": "社区实现，需对应浏览器环境和登录；实际工具以仓库为准。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/iFurySt/RedNote-MCP",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/iFurySt/RedNote-MCP",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "wenyan",
+      "name": "微信公众号 · 文颜",
+      "category": "social",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/caol64/wenyan-mcp",
+      "summary": "将 Markdown 排版后上传到微信公众号。",
+      "requirements": "需要公众号 AppID 与 Secret；草稿上传不等于群发成功。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/caol64/wenyan-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/caol64/wenyan-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "wechat-download",
+      "name": "微信公众号 · 下载工具",
+      "category": "social",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/qiye45/wechatDownload",
+      "summary": "下载和整理公众号文章，提供供 Agent 使用的接入方式。",
+      "requirements": "需要微信登录态；桌面工具和 MCP 的覆盖范围不同。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/qiye45/wechatDownload",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/qiye45/wechatDownload",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "weread-community",
+      "name": "微信读书 · 社区 MCP",
+      "category": "notes",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/freestylefly/mcp-server-weread",
+      "summary": "读取书籍、笔记和划线内容。",
+      "requirements": "需要微信读书 Cookie；与官方 Skill 分开收录。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/freestylefly/mcp-server-weread",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/freestylefly/mcp-server-weread",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "bilibili",
+      "name": "Bilibili",
+      "category": "social",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/huccihuang/bilibili-mcp-server",
+      "summary": "查询视频信息和搜索 B站内容。",
+      "requirements": "部分操作需要登录或平台凭据，依工具而定。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/huccihuang/bilibili-mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/huccihuang/bilibili-mcp-server",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "category": "social",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/qinyuanpei/mcp-server-weibo",
+      "summary": "读取微博内容、用户信息与热搜。",
+      "requirements": "热搜与个人内容的登录要求不同。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/qinyuanpei/mcp-server-weibo",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/qinyuanpei/mcp-server-weibo",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "douyin-publish",
+      "name": "抖音 · 发布工具",
+      "category": "social",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/lancelin111/douyin-mcp-server",
+      "summary": "通过浏览器自动化上传和发布抖音视频。",
+      "requirements": "需要扫码登录；与抖音官方开放平台的授权和工具不同。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/lancelin111/douyin-mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/lancelin111/douyin-mcp-server",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "douban",
+      "name": "豆瓣",
+      "category": "social",
+      "types": [
+        "MCP",
+        "CLI"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/jackjin1997/douban-mcp",
+      "summary": "查询电影、图书和管理个人收藏。",
+      "requirements": "个人收藏写入需要登录；先区分查询与评分、标记等写操作。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/jackjin1997/douban-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/jackjin1997/douban-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "xianyu-readonly",
+      "name": "闲鱼／淘宝／京东／拼多多 · 浏览器只读查询",
+      "category": "commerce",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/Subwoofer91/xianyu-mcp",
+      "summary": "复用本地登录浏览器查询电商商品。",
+      "requirements": "平台覆盖与字段可能变化，需真实账号验证；不据仓库名称推断每个平台稳定可用。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/Subwoofer91/xianyu-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/Subwoofer91/xianyu-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "goofish",
+      "name": "闲鱼 · Goofish MCP",
+      "category": "commerce",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/iceycn/goofish-mcp",
+      "summary": "接入闲鱼商品搜索、收藏、订单和 IM 等接口能力。",
+      "requirements": "非官方包装，需要登录；验证码和风控须人工处理。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/iceycn/goofish-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/iceycn/goofish-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "pdd-merchant",
+      "name": "拼多多 · 商家后台",
+      "category": "commerce",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/mingkingss230-hash/PDD-MMS-MCP",
+      "summary": "查询经营数据、商品数据、评价及客服聊天记录。",
+      "requirements": "主要面向商家后台，不能当作普通买家的通用拼多多 MCP。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/mingkingss230-hash/PDD-MMS-MCP",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/mingkingss230-hash/PDD-MMS-MCP",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "ali-mcp",
+      "name": "淘宝／闲鱼 · ali-mcp",
+      "category": "commerce",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/Tsinglung-Tseng/ali-mcp",
+      "summary": "提供淘宝与闲鱼的浏览器自动化接入。",
+      "requirements": "需要平台登录；具体读写范围以工具列表为准。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/Tsinglung-Tseng/ali-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/Tsinglung-Tseng/ali-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "shimo",
+      "name": "石墨文档",
+      "category": "notes",
+      "types": [
+        "MCP",
+        "CLI"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/kanyun-inc/rush-shimo-cli",
+      "summary": "读取石墨文档，提供 CLI、SDK 与 MCP 接口。",
+      "requirements": "需要石墨访问权限和相应凭据。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/kanyun-inc/rush-shimo-cli",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/kanyun-inc/rush-shimo-cli",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "wolai",
+      "name": "我来 wolai",
+      "category": "notes",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/LittlePeter52012/wolai-mcp",
+      "summary": "通过开放接口读写知识库。",
+      "requirements": "需要应用凭据和文档权限。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/LittlePeter52012/wolai-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/LittlePeter52012/wolai-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "flomo-community",
+      "name": "flomo · 社区写入工具",
+      "category": "notes",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/chatmcp/mcp-server-flomo",
+      "summary": "通过 flomo API 写入笔记。",
+      "requirements": "以写入为主；不能把它当作官方 MCP 的完整读写能力。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/chatmcp/mcp-server-flomo",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/chatmcp/mcp-server-flomo",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "wecom-bot",
+      "name": "企业微信 · 群机器人",
+      "category": "office",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/loonghao/wecom-bot-mcp-server",
+      "summary": "向企业微信群机器人发送消息与附件。",
+      "requirements": "需要群机器人 Webhook；不等于企业微信通讯录或审批 API。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/loonghao/wecom-bot-mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/loonghao/wecom-bot-mcp-server",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "notify",
+      "name": "多平台消息推送",
+      "category": "office",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/aahl/mcp-notify",
+      "summary": "把通知推送到 Bark、微信、钉钉、飞书、Telegram 等渠道。",
+      "requirements": "每个渠道需单独配置；只在用户授权后发送。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/aahl/mcp-notify",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/aahl/mcp-notify",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "finance-community",
+      "name": "FinanceMCP",
+      "category": "finance",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/guangxiangdebizi/FinanceMCP",
+      "summary": "聚合 Tushare、Binance 等金融数据源。",
+      "requirements": "数据源 Token、配额和覆盖市场各不相同。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/guangxiangdebizi/FinanceMCP",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/guangxiangdebizi/FinanceMCP",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "akshare",
+      "name": "AKShare · aktools",
+      "category": "finance",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/aahl/mcp-aktools",
+      "summary": "通过 AKTools 提供金融行情与数据查询。",
+      "requirements": "需运行或连接 AKTools；第三方数据源可用性会变化。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/aahl/mcp-aktools",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/aahl/mcp-aktools",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "eastmoney-community",
+      "name": "东方财富 · 社区 MCP",
+      "category": "finance",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/27dream/mcp-eastmoney",
+      "summary": "查询东方财富行情和金融资讯。",
+      "requirements": "非券商交易授权；具体数据覆盖和费用以仓库为准。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/27dream/mcp-eastmoney",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/27dream/mcp-eastmoney",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "longbridge",
+      "name": "长桥证券",
+      "category": "finance",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/longbridge/longbridge-mcp",
+      "summary": "查询行情、账户、持仓、自选及订单。",
+      "requirements": "需要账户授权；包含交易能力，不能默认当作只读工具。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/longbridge/longbridge-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/longbridge/longbridge-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "paper-search",
+      "name": "多源论文检索",
+      "category": "research",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/openags/paper-search-mcp",
+      "summary": "搜索和下载 arXiv、PubMed 等来源的论文。",
+      "requirements": "部分来源需要 Key、订阅或受下载限制。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/openags/paper-search-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/openags/paper-search-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "cnki",
+      "name": "知网 · 社区检索",
+      "category": "research",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/xxxxchaos/cnki-mcp-server",
+      "summary": "查询中文学术文献线索。",
+      "requirements": "搜索与全文下载权限分开；不承诺绕过订阅。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/xxxxchaos/cnki-mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/xxxxchaos/cnki-mcp-server",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "aminer",
+      "name": "AMiner · 社区 MCP",
+      "category": "research",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/huanghuoguoguo/aminer-mcp",
+      "summary": "查询学者、论文和专利信息。",
+      "requirements": "需要 AMiner 授权或 Token；额度按上游账号计算。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/huanghuoguoguo/aminer-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/huanghuoguoguo/aminer-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "legal-tools",
+      "name": "中国法律与案例 · 社区工具",
+      "category": "research",
+      "types": [
+        "MCP",
+        "Skill"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/moyupeng0422/legal-tools",
+      "summary": "检索中国法律法规和案例资料。",
+      "requirements": "检索结果需核对现行原文，不等于专业法律意见。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/moyupeng0422/legal-tools",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/moyupeng0422/legal-tools",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "mijia",
+      "name": "小米米家",
+      "category": "home",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/handsomejustin/mijia-control",
+      "summary": "把米家设备控制接入 MCP 与 HomeKit。",
+      "requirements": "需要小米账号登录及设备权限；控制命令会改变真实设备状态。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/handsomejustin/mijia-control",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/handsomejustin/mijia-control",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "home-assistant",
+      "name": "Home Assistant",
+      "category": "home",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://www.home-assistant.io/integrations/mcp_server/",
+      "summary": "将授权暴露的智能家居实体提供给 MCP 客户端。",
+      "requirements": "需要运行 Home Assistant 并明确开放哪些设备。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://www.home-assistant.io/integrations/mcp_server/",
+      "source_date": "2026-12-07",
+      "documentation": "https://www.home-assistant.io/integrations/mcp_server/",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "netease-community",
+      "name": "网易云音乐 · 社区 MCP",
+      "category": "media",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/Cheiineeey/netease-music-mcp",
+      "summary": "音乐播放、歌词与歌单管理。",
+      "requirements": "需要登录态；音乐版权与播放能力仍受平台限制。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/Cheiineeey/netease-music-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/Cheiineeey/netease-music-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "meting",
+      "name": "网易云／QQ音乐／酷狗／酷我",
+      "category": "media",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/ELDment/Meting-Agent",
+      "summary": "通过音乐服务代理向 Agent 提供多平台音乐查询。",
+      "requirements": "各平台接口和可播放资源可能变化。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/ELDment/Meting-Agent",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/ELDment/Meting-Agent",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "vidu",
+      "name": "Vidu",
+      "category": "media",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/shengshu-ai/vidu-mcp",
+      "summary": "提交文生视频、图生视频及参考视频生成任务。",
+      "requirements": "需要 API Key 与生成额度。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/shengshu-ai/vidu-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/shengshu-ai/vidu-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tripo",
+      "name": "Tripo3D",
+      "category": "design",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/Tripo-Developer/tripo-mcp",
+      "summary": "生成三维资产并与 Blender 工作流联动。",
+      "requirements": "需要 Tripo 授权；部分功能依赖 Blender 与插件。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/Tripo-Developer/tripo-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/Tripo-Developer/tripo-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "mureka",
+      "name": "Mureka",
+      "category": "media",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/SkyworkAI/Mureka-mcp",
+      "summary": "生成歌词、歌曲和纯音乐。",
+      "requirements": "需要 API Key 和额度，国内与国际服务账号可能不同。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/SkyworkAI/Mureka-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/SkyworkAI/Mureka-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "leetcode",
+      "name": "LeetCode",
+      "category": "research",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/jinzcdev/leetcode-mcp-server",
+      "summary": "查询题目、用户信息与提交记录。",
+      "requirements": "个人数据需登录态；站点与工具支持范围按仓库确认。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/jinzcdev/leetcode-mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/jinzcdev/leetcode-mcp-server",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "google-workspace",
+      "name": "Google Workspace · 社区 MCP",
+      "category": "office",
+      "types": [
+        "MCP"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/taylorwilsdon/google_workspace_mcp",
+      "summary": "连接 Gmail、日历、Drive、Docs、Sheets 等 Workspace 服务。",
+      "requirements": "需要 Google OAuth、API 开通及各应用作用域。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/taylorwilsdon/google_workspace_mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/taylorwilsdon/google_workspace_mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "category": "notes",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/makenotion/notion-mcp-server",
+      "summary": "读取和编辑 Notion 页面、数据库及内容。",
+      "requirements": "自托管服务器与官方远程 MCP 是不同接入路径；需要授权页面。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/makenotion/notion-mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/makenotion/notion-mcp-server",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "category": "office",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://linear.app/docs/mcp",
+      "summary": "查询和维护 Issue、项目与团队工作。",
+      "requirements": "需要工作区授权；能力受账号角色限制。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://linear.app/docs/mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://linear.app/docs/mcp",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "category": "office",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.slack.dev/ai/mcp-server",
+      "summary": "搜索和操作 Slack 消息与频道。",
+      "requirements": "需要组织和用户授权；套餐、管理策略与工具可见性按官方文档确认。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://docs.slack.dev/ai/mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://docs.slack.dev/ai/mcp-server",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "atlassian",
+      "name": "Jira／Confluence",
+      "category": "office",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/atlassian/atlassian-mcp-server",
+      "summary": "查询和维护 Jira 工作项及 Confluence 内容。",
+      "requirements": "需要 Atlassian 账号和站点授权。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/atlassian/atlassian-mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/atlassian/atlassian-mcp-server",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "todoist",
+      "name": "Todoist",
+      "category": "office",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/Doist/todoist-mcp",
+      "summary": "查询和管理任务与项目。",
+      "requirements": "需要 Todoist 账号授权。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/Doist/todoist-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/Doist/todoist-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "category": "dev",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/github/github-mcp-server",
+      "summary": "访问代码仓库、Issue、PR 与工作流。",
+      "requirements": "需要账号授权并限制工具集；读权限不等于写权限。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/github/github-mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/github/github-mcp-server",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "category": "dev",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://docs.gitlab.com/user/model_context_protocol/mcp_server/",
+      "summary": "操作 GitLab 项目、Issue 与合并请求。",
+      "requirements": "版本、套餐、实例配置和认证要求以官方文档为准。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://docs.gitlab.com/user/model_context_protocol/mcp_server/",
+      "source_date": "2026-12-07",
+      "documentation": "https://docs.gitlab.com/user/model_context_protocol/mcp_server/",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "category": "design",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "summary": "读取设计上下文，辅助设计转代码。",
+      "requirements": "需要设计稿访问权限；远程与桌面接入的前提不同。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/figma/mcp-server-guide",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/figma/mcp-server-guide",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "category": "design",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://www.canva.dev/docs/apps/mcp/",
+      "summary": "为 Canva 应用开发提供文档、工具和开发上下文。",
+      "requirements": "开发用 MCP 与面向用户的设计编辑连接器不同，不能混同。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://www.canva.dev/docs/apps/mcp/",
+      "source_date": "2026-12-07",
+      "documentation": "https://www.canva.dev/docs/apps/mcp/",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "category": "media",
+      "types": [
+        "MCP"
+      ],
+      "provider": "官方",
+      "url": "https://elevenlabs.io/docs/agents-platform/operate/hosted-mcp",
+      "summary": "调用语音合成、声音和音频相关工具。",
+      "requirements": "官方托管 MCP 使用 OAuth；需要账户授权及额度。",
+      "limitations": "旧本地仓库已归档并推荐迁移到托管服务。",
+      "source": "https://github.com/elevenlabs/elevenlabs-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://elevenlabs.io/docs/agents-platform/operate/hosted-mcp",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "markitdown",
+      "name": "MarkItDown",
+      "category": "notes",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp",
+      "summary": "把文档等文件转换为 Markdown。",
+      "requirements": "转换范围和可选依赖按文件格式不同；远程文件与本地文件权限需区分。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "category": "finance",
+      "types": [
+        "MCP"
+      ],
+      "provider": "官方",
+      "url": "https://docs.stripe.com/mcp",
+      "summary": "通过 Stripe 官方托管 MCP 连接支付和业务工具。",
+      "requirements": "通过 OAuth 授权 Stripe 账号，区分测试和生产模式。",
+      "limitations": "旧 @stripe/mcp 与 agent-toolkit 已弃用。",
+      "source": "https://github.com/stripe/ai",
+      "source_date": "2026-12-07",
+      "documentation": "https://docs.stripe.com/mcp",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "category": "finance",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/paypal/agent-toolkit",
+      "summary": "提供支付和商务相关 Agent 工具。",
+      "requirements": "需要商户或应用授权；具体交易能力受账号限制。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/paypal/agent-toolkit",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/paypal/agent-toolkit",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify · 开发 MCP",
+      "category": "commerce",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://shopify.dev/docs/apps/build/devmcp",
+      "summary": "查询 Shopify 文档、API Schema 并辅助应用开发。",
+      "requirements": "不是默认获得商店全部订单与客户数据的连接器。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://shopify.dev/docs/apps/build/devmcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://shopify.dev/docs/apps/build/devmcp",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "hubspot",
+      "name": "HubSpot",
+      "category": "office",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
+      "summary": "连接 CRM 记录和业务上下文。",
+      "requirements": "需要 HubSpot 账号授权和相应数据权限。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "category": "cloud",
+      "types": [
+        "MCP"
+      ],
+      "provider": "官方",
+      "url": "https://github.com/cloudflare/mcp",
+      "summary": "管理 Workers、KV、R2、D1 等 Cloudflare 服务。",
+      "requirements": "需要账号授权；不同服务器开放不同资源权限。",
+      "limitations": "广泛 API 访问优先使用新服务器；旧仓库中部分专用服务器已弃用。",
+      "source": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/cloudflare/mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "google-mcp",
+      "name": "Google／Google Cloud",
+      "category": "cloud",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/google/mcp",
+      "summary": "汇总 Google 官方远程与本地 MCP 服务及接入示例。",
+      "requirements": "这是官方服务集合；需按具体产品启用 API 和认证。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/google/mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/google/mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "azure",
+      "name": "Microsoft／Azure",
+      "category": "cloud",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/microsoft/mcp",
+      "summary": "连接 Azure 等 Microsoft 服务的 MCP 实现集合。",
+      "requirements": "需要对应租户、订阅与角色权限。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/microsoft/mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/microsoft/mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/supabase/mcp",
+      "summary": "查询和管理项目、数据库、日志及 Edge Functions。",
+      "requirements": "需要授权；建议先限定项目与只读范围。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/supabase/mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/supabase/mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "neon",
+      "name": "Neon",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/neondatabase/mcp-server-neon",
+      "summary": "管理 Postgres 项目、分支和数据库。",
+      "requirements": "需要 Neon 账号授权；数据库写入与分支操作需分别判断。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/neondatabase/mcp-server-neon",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/neondatabase/mcp-server-neon",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB／Atlas",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "summary": "查询 MongoDB 数据并连接 Atlas 管理能力。",
+      "requirements": "需连接凭据及数据库权限；可用工具随配置变化。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/redis/mcp-redis",
+      "summary": "通过 MCP 读取和操作 Redis 数据。",
+      "requirements": "需要 Redis 连接信息，写入命令会改变数据。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/redis/mcp-redis",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/redis/mcp-redis",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "database-toolbox",
+      "name": "MCP Toolbox for Databases",
+      "category": "data",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "summary": "为多种 SQL 与 NoSQL 数据源配置可调用工具。",
+      "requirements": "需要配置数据源与工具；不是所有数据库自动获得统一权限。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/googleapis/mcp-toolbox",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/googleapis/mcp-toolbox",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "category": "observe",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/getsentry/sentry-mcp",
+      "summary": "查询错误、Issue 和诊断上下文。",
+      "requirements": "需要组织与项目授权。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/getsentry/sentry-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/getsentry/sentry-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "posthog",
+      "name": "PostHog",
+      "category": "observe",
+      "types": [
+        "MCP"
+      ],
+      "provider": "官方",
+      "url": "https://posthog.com/docs/model-context-protocol",
+      "summary": "查询产品分析、功能开关和错误跟踪信息。",
+      "requirements": "需要项目授权，部分工具可修改配置。",
+      "limitations": "旧 PostHog/mcp 仓库已归档；实现迁入 PostHog 主仓库 services/mcp。",
+      "source": "https://github.com/PostHog/mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://posthog.com/docs/model-context-protocol",
+      "verification": "页面可读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "google-analytics",
+      "name": "Google Analytics",
+      "category": "observe",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/googleanalytics/google-analytics-mcp",
+      "summary": "读取 Analytics 属性、报表与分析数据。",
+      "requirements": "需要 Google 认证和对应属性访问权限。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/googleanalytics/google-analytics-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/googleanalytics/google-analytics-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "category": "browser",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "summary": "通过浏览器状态操作网页并执行自动化流程。",
+      "requirements": "需要浏览器环境；通用浏览器操作不等于平台官方 API。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/microsoft/playwright-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/microsoft/playwright-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "chrome-devtools",
+      "name": "Chrome DevTools",
+      "category": "browser",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "summary": "检查页面、调试网络和分析浏览器性能。",
+      "requirements": "需要 Chrome 调试环境；慎选连接的浏览器会话。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "category": "search",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "summary": "搜索、抓取和爬取网页内容。",
+      "requirements": "需要服务授权或自建环境；配额以部署方式为准。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "exa",
+      "name": "Exa",
+      "category": "search",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/exa-labs/exa-mcp-server",
+      "summary": "网络搜索、内容读取与代码上下文检索。",
+      "requirements": "托管和自建接入方式不同，免费范围与额度需看当前文档。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/exa-labs/exa-mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/exa-labs/exa-mcp-server",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "tavily",
+      "name": "Tavily",
+      "category": "search",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/tavily-ai/tavily-mcp",
+      "summary": "网页搜索、内容提取和研究数据获取。",
+      "requirements": "需要 API Key 与账户额度。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/tavily-ai/tavily-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/tavily-ai/tavily-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "brave",
+      "name": "Brave Search",
+      "category": "search",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/brave/brave-search-mcp-server",
+      "summary": "网页、本地信息、图片等搜索。",
+      "requirements": "需要 Brave Search API Key，工具能力由套餐决定。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/brave/brave-search-mcp-server",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/brave/brave-search-mcp-server",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "docker-gateway",
+      "name": "Docker MCP Gateway",
+      "category": "access",
+      "types": [
+        "MCP"
+      ],
+      "provider": "目录标注官方",
+      "url": "https://github.com/docker/mcp-gateway",
+      "summary": "在容器中管理和运行多个 MCP 服务。",
+      "requirements": "是运行与聚合层，具体软件仍需各自的服务和授权。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/docker/mcp-gateway",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/docker/mcp-gateway",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "official-registry",
+      "name": "MCP 官方 Registry",
+      "category": "directories",
+      "types": [
+        "目录"
+      ],
+      "provider": "官方",
+      "url": "https://github.com/modelcontextprotocol/registry",
+      "summary": "发现已登记的 MCP 服务及其发布信息。",
+      "requirements": "注册记录不等于逐项安全审核或稳定性保证。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/modelcontextprotocol/registry",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/modelcontextprotocol/registry",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "awesome-agent-mcp",
+      "name": "国内官方 MCP／CLI／Skill 索引",
+      "category": "directories",
+      "types": [
+        "目录"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/guanmo-ai/awesome-agent-mcp",
+      "summary": "按国内服务分类收集接入文档、权限和安装信息。",
+      "requirements": "导航清单，不会自动连接所有服务；本专题复用了其公开目录事实。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/guanmo-ai/awesome-agent-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/guanmo-ai/awesome-agent-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "awesome-china-mcp",
+      "name": "Awesome China MCP",
+      "category": "directories",
+      "types": [
+        "目录"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/zackchewa/awesome-china-mcp",
+      "summary": "整理中国应用的官方与社区 MCP，并注明其他接入形态。",
+      "requirements": "MCP、Skill 和仅有 API 的历史线索需分别判断。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/zackchewa/awesome-china-mcp",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/zackchewa/awesome-china-mcp",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "awesome-cn",
+      "name": "国内 MCP 服务简表",
+      "category": "directories",
+      "types": [
+        "目录"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/LeslieLeung/awesome-mcp-server-cn",
+      "summary": "国内常见服务的 MCP 链接清单。",
+      "requirements": "README 标注更新于 2025-04-30，适合补充线索。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/LeslieLeung/awesome-mcp-server-cn",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/LeslieLeung/awesome-mcp-server-cn",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "awesome-zh",
+      "name": "Awesome MCP ZH",
+      "category": "directories",
+      "types": [
+        "目录"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/yzfly/Awesome-MCP-ZH",
+      "summary": "中文 MCP 服务器、客户端和学习资源集合。",
+      "requirements": "综合资源导航，不是单一软件接入服务。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/yzfly/Awesome-MCP-ZH",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/yzfly/Awesome-MCP-ZH",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "official-list",
+      "name": "Official MCP Servers",
+      "category": "directories",
+      "types": [
+        "目录"
+      ],
+      "provider": "社区",
+      "url": "https://github.com/VoltAgent/official-mcp-servers",
+      "summary": "按领域收集供应商 MCP 文档和仓库。",
+      "requirements": "官方身份为目录维护者标注，使用时仍需回到供应商文档核实。",
+      "limitations": "未安装或调用实测。",
+      "source": "https://github.com/VoltAgent/official-mcp-servers",
+      "source_date": "2026-12-07",
+      "documentation": "https://github.com/VoltAgent/official-mcp-servers",
+      "verification": "仓库文档已读取",
+      "checked_at": "2026-12-07"
+    }
+  ]
+}
