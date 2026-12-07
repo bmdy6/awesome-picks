@@ -1,4 +1,4 @@
-updated_at: '2026-12-01'
+updated_at: '2026-12-07'
 repos:
 - repo: bagidea/bagidea-office
   category: Agent 与编程工作台
@@ -1941,6 +1941,41 @@ repos:
   tier: 精选
   what: 驱动 Chromium、Firefox 与 WebKit 的自动化测试框架
   verdict: 保留真实浏览器交互、截图与端到端回归测试能力，辅助页面和流程验收。
+  status: 收藏
+- repo: guanmo-ai/awesome-agent-mcp
+  category: 自动化与集成
+  subcategory: 平台接口与集成
+  tier: 精选
+  what: 国内厂商 MCP、CLI 与 Skill 接入导航
+  verdict: 按软件整理公开文档、授权条件与接入方式，作为软件专题的主要来源。
+  status: 收藏
+- repo: zackchewa/awesome-china-mcp
+  category: 自动化与集成
+  subcategory: 平台接口与集成
+  tier: 精选
+  what: 中国应用的官方与社区 MCP 索引
+  verdict: 补充国内应用的社区实现，并区分 MCP、Skill 和仅有 API 的线索。
+  status: 收藏
+- repo: VoltAgent/official-mcp-servers
+  category: 自动化与集成
+  subcategory: 平台接口与集成
+  tier: 精选
+  what: 按领域分类的供应商 MCP 目录
+  verdict: 查找常见国际软件的接入入口，使用前仍需核对原始文档。
+  status: 收藏
+- repo: r266-tech/agent-access
+  category: 自动化与集成
+  subcategory: 平台接口与集成
+  tier: 精选
+  what: 面向中文应用的 CLI 发现与调用入口
+  verdict: 集中发现微信、豆瓣、大众点评等工具，并标明安装状态与能力边界。
+  status: 收藏
+- repo: modelcontextprotocol/registry
+  category: 自动化与集成
+  subcategory: 平台接口与集成
+  tier: 精选
+  what: MCP 服务登记与发现目录
+  verdict: 使用标准元数据发现服务版本和分发入口，登记不等于安全审计。
   status: 收藏
 own_projects:
 - repo: bmdy6/bmdy6

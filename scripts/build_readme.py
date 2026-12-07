@@ -158,7 +158,8 @@ def render(data):
              '外部项目按用途查找；[我自己的作品统一看 GitHub 主页](https://github.com/bmdy6)。', '',
              '## 目录', '']
     lines += [f'- [{category}](#{slug})' for category, (slug, _) in SECTIONS.items()]
-    lines += ['- [好看的前端页面](#sites)', '- [我自己的项目](#own-projects)',
+    lines += ['- [软件与生活服务接入专题：MCP、CLI、Skill](categories/software-integrations/README.md)',
+              '- [好看的前端页面](#sites)', '- [我自己的项目](#own-projects)',
               '- [看过没选](#not-selected)', '- [维护方式](#maintenance)', '',
               f"外部项目 **{len(repos)}** 个：精选 {tiers['精选']}、值得看 {tiers['值得看']}、看过没选 {tiers['看过没选']}。",
               f"另收好看的前端页面 **{len(data['sites'])}** 个。", f"整理日期：{data['updated_at']}。", '', *starter_cards(repos)]
@@ -168,6 +169,8 @@ def render(data):
         lines += [f'<a id="{slug}"></a>', '', f'## {category}', '']
         if slug == 'frontend':
             lines += ['从设计规范、原型组件到动效和预览，沿同一条路径查找。真实浏览器流程验收可继续看[自动化与集成中的 Playwright](#automation)。', '']
+        if slug == 'automation':
+            lines += ['找某个软件的接入方式，可看[软件与生活服务接入专题](categories/software-integrations/README.md)：按餐饮出行、电商、社交、办公、设计、金融、开发等用途分类，区分官方与社区来源、MCP 与 CLI／Skill，并保留接入门槛和文档读取情况。', '']
         active = [r for r in repos if r['category'] == category and r['tier'] != '看过没选']
         lines += project_previews(active)
         for subcategory in subcategories:
@@ -198,15 +201,16 @@ def render(data):
             if subset:
                 lines += [f'#### {subcategory}', '', *table(subset), '']
     lines += ['</details>', '', '<a id="maintenance"></a>', '', '## 维护方式', '',
-              '唯一数据源是 [data/repos.yaml](data/repos.yaml)，请勿手改生成的 README。', '',
+              '项目收藏与前端页面的数据源是 [data/repos.yaml](data/repos.yaml)，请勿手改生成的 README。', '',
+              '软件接入专题的数据源是 [data/software-integrations.json](data/software-integrations.json)，用 `python3 scripts/build_integrations.py` 生成；加 `--check` 检查同步。公开文档来源与许可单独保存在[专题来源说明](categories/software-integrations/SOURCES.md)。', '',
               '新增外部项目时填写 `repo`、`category`、`subcategory`、`tier`、`what`、`verdict`（为什么收藏）、`status`；主类与子类从上方目录选择，没有试用证据时状态填“收藏”。', '',
               '每个项目只放一个主要用途，相关场景可加导航链接，不复制条目。自有项目目录由 [GitHub 主页](https://github.com/bmdy6)统一维护；`own_projects` 历史数据保留兼容，不再生成第二份作品列表。', '',
               '好看的前端页面放在 `sites`，填写 `name`、`url`、`style`（风格分组）、`what`（亮点）、`x`（来源帖）；个人主页在参考的加 `homepage_ref`。', '',
               '能用截图讲清用途的项目可加 `preview`。填写公开截图地址 `image`、官方演示链接 `url`、替代文字 `alt` 和图注 `caption`。', '',
               '```bash', 'python3 -m pip install PyYAML==6.0.3', 'python3 scripts/build_readme.py',
               'python3 scripts/build_readme.py --check', 'python3 -m unittest discover -s tests', '```', '',
-              'CI 校验分类字段、条目完整性与 README 是否同步。公开数据不保存私人路径、浏览记录、会话原文或来源证据字段。', '',
-              '本清单采用 [CC0-1.0](LICENSE)；所链接项目按各自条款使用。']
+              'CI 校验分类字段、条目完整性与生成页是否同步。公开数据不保存私人路径、私人浏览记录或会话原文；软件专题只保留公开来源链接和文档读取状态。', '',
+              '本清单原创内容采用 [CC0-1.0](LICENSE)；软件专题引用材料遵循其[上游许可](categories/software-integrations/SOURCES.md)，所链接项目按各自条款使用。']
     return '\n'.join(lines) + '\n'
 
 
